@@ -21,6 +21,26 @@ import shots as SH  # noqa: E402
 _S = {"init": False}
 UP = Vector((0, 0, 1))
 
+# ------------------------------------------------------------------ 영어판 (SY_EN=1): 영어 대사 시각 -> 한국어 장면 시각
+EN = os.environ.get("SY_EN") == "1"
+_RT = None
+if EN:
+    _RT = json.load(open(os.path.join(DIR, "..", "audio", "en", "retime.json"), encoding="utf-8"))
+
+
+def tmap(T):
+    """영어판이면 영어 시각 T 를 한국어 장면 시각으로 (대사 한 줄 안에서는 같은 비율로 늘이고 줄임)."""
+    if _RT is None:
+        return T
+    ko, en = _RT["ko"], _RT["en"]
+    if T <= en[0]:
+        return ko[0]
+    for i in range(len(en) - 1):
+        if T <= en[i + 1]:
+            f = (T - en[i]) / max(1e-6, en[i + 1] - en[i])
+            return ko[i] + f * (ko[i + 1] - ko[i])
+    return ko[-1] - 1e-3
+
 
 def bpos(x, y, z):
     return Vector((x, -z, y))
@@ -153,7 +173,8 @@ def fmt_secs(v, two_line=True):
     d, r = divmod(v, 86400)
     h, r = divmod(r, 3600)
     m, s = divmod(r, 60)
-    return f"{d:,}일" + ("\n" if two_line else " ") + f"{h:02d}:{m:02d}:{s:02d}"
+    unit = (" day" if d == 1 else " days") if EN else "일"
+    return f"{d:,}{unit}" + ("\n" if two_line else " ") + f"{h:02d}:{m:02d}:{s:02d}"
 
 
 _HMS = __import__("re").compile(r"(\d[\d,]*):(\d\d):(\d\d)")
@@ -559,7 +580,7 @@ def film_frame(scene, depsgraph=None):
     if not _S["init"]:
         _init()
     ff = scene.frame_current + scene.frame_subframe
-    T = max(ff - 1, 0) / 30.0
+    T = tmap(max(ff - 1, 0) / 30.0)
     i = max(0, bisect.bisect_right(_S["starts"], T + 1e-6) - 1)
     sh = _S["shots"][i]
     t = T - sh["start"]

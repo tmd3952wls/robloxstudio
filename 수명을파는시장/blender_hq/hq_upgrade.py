@@ -1423,7 +1423,7 @@ def hq_frame(scene, depsgraph=None):
     if not HQ["ready"]:
         return
     ff = scene.frame_current + scene.frame_subframe
-    T = max(ff - 1, 0) / 30.0
+    T = RT.tmap(max(ff - 1, 0) / 30.0)
     sh = RT._S["shots"][RT._S["last"]] if RT._S.get("last") is not None else None
     if sh is None:
         return
@@ -1494,7 +1494,7 @@ def numbers():
         tmp.evaluated_get(dg).to_mesh_clear()
         return r
     cw = {}
-    for ch in "0123456789,:일 ":
+    for ch in "0123456789,:일 days":
         cw[ch] = (ext("0" + ch * 10 + "0")[0] - ext("00")[0]) / 10.0
     h1 = ext("0")[1]
     pitch = ext("0\n0\n0")[1] - ext("0\n0")[1]
@@ -1757,8 +1757,58 @@ def crib():
         _box(f"XQ_CribEnd{side}", (cx - hx, CRIB_TOP - 0.25, z - 0.08), (cx + hx, CRIB_TOP + 0.85, z + 0.08), wc, wood)
 
 
+# ------------------------------------------------------------------ 영어판 간판 (SY_EN=1)
+EN_SIGNS = {
+    "장미 1:00:00": "Rose 1:00:00", "수프 3:00:00": "Soup 3:00:00", "꽃 한 다발 0:30:00": "Flowers 0:30:00",
+    "우산 24:00:00": "Umbrella 24:00:00", "시간 팝니다": "Time for Sale", "치즈 2:00:00": "Cheese 2:00:00",
+    "차 한 잔 0:10:00": "Tea 0:10:00", "사과 3개 0:20:00": "3 Apples 0:20:00", "빵 1개 1:00:00": "Bread 1:00:00",
+    "배 2개 0:40:00": "2 Pears 0:40:00", "시간 삽니다": "We Buy Time", "시계 수리점": "Clock Repair",
+    "시간 은행": "Time Bank", "시간의 마을": "Town of Time",
+    "시간은 팔 수 있다\n그리고 나눌 수 있다": "You can sell time.\nBut you can also share it.",
+}
+
+
+def en_signs():
+    """간판·게시판 글자를 영어로. 원래 글자 폭·높이 안에 들어가게 크기를 줄인다(키우지는 않음).
+    숨은 컬렉션의 물체는 dimensions 가 갱신되지 않으므로 임시 글자 물체로 잰다."""
+    tcu = bpy.data.curves.new("EN_Measure", "FONT")
+    tmp = bpy.data.objects.new("EN_Measure", tcu)
+    bpy.context.scene.collection.objects.link(tmp)
+
+    def ext(cu, body):
+        tcu.font, tcu.size, tcu.space_line, tcu.body = cu.font, cu.size, cu.space_line, body
+        tcu.align_x, tcu.align_y = cu.align_x, cu.align_y
+        dg = bpy.context.evaluated_depsgraph_get()
+        dg.update()
+        me = tmp.evaluated_get(dg).to_mesh()
+        xs = [v.co.x for v in me.vertices]
+        ys = [v.co.y for v in me.vertices]
+        r = (max(xs) - min(xs), max(ys) - min(ys)) if xs else (1.0, 1.0)
+        tmp.evaluated_get(dg).to_mesh_clear()
+        return r
+    n = 0
+    for ob in bpy.data.objects:
+        if ob.type != "FONT" or ob is tmp:
+            continue
+        key = ob.data.body.replace("  ", " ")
+        en = EN_SIGNS.get(key)
+        if en is None:
+            continue
+        w0, h0 = ext(ob.data, ob.data.body)
+        w1, h1 = ext(ob.data, en)
+        k = min(1.0, w0 / max(w1, 1e-6), (h0 * 1.15) / max(h1, 1e-6))
+        ob.data.body = en
+        ob.data.size *= k
+        n += 1
+    bpy.data.objects.remove(tmp)
+    bpy.data.curves.remove(tcu)
+    print("EN_SIGNS", n, flush=True)
+
+
 def apply():
     RT._init()
+    if RT.EN:
+        en_signs()
     qmark_object()
     door_hole()
     crib()
