@@ -1,0 +1,12 @@
+11-28 00:25:51 start 300 frames -> C:\Users\tmd39\Desktop\haru_short\여사친의하트\audio\en\..\..\out\미리보기_영어.mp4
+eq=saturation=0.45:enable='between(t,86.368,89.071)+between(t,106.284,107.693)',colorbalance=rs=0.08:gs=0.03:bs=-0.08:enable='between(t,86.368,89.071)+between(t,106.284,107.693)',subtitles=subs.ass:fontsdir=../fonts,format=yuv420p
+11-28 00:26:05 end exit 0 13s
+11-28 07:12:18 start 3573 frames -> C:\Users\tmd39\Desktop\haru_short\여사친의하트\audio\en\..\..\out\여사친의하트_영어.mp4
+eq=saturation=0.45:enable='between(t,86.368,89.071)+between(t,106.284,107.693)',colorbalance=rs=0.08:gs=0.03:bs=-0.08:enable='between(t,86.368,89.071)+between(t,106.284,107.693)',subtitles=subs.ass:fontsdir=../fonts,format=yuv420p
+11-28 07:15:23 end exit 0 185s
+11-28 18:17:03 start 360 frames -> C:\Users\tmd39\Desktop\haru_short\여사친의하트\audio\en\..\..\out\미리보기_영어.mp4
+eq=saturation=0.45:enable='between(t,86.368,89.071)+between(t,106.284,107.693)',colorbalance=rs=0.08:gs=0.03:bs=-0.08:enable='between(t,86.368,89.071)+between(t,106.284,107.693)',subtitles=subs.ass:fontsdir=../fonts,format=yuv420p
+11-28 18:17:18 end exit 0 15s
+11-28 18:17:38 start 3573 frames -> C:\Users\tmd39\Desktop\haru_short\여사친의하트\audio\en\..\..\out\여사친의하트_영어_1.mp4
+eq=saturation=0.45:enable='between(t,86.368,89.071)+between(t,106.284,107.693)',colorbalance=rs=0.08:gs=0.03:bs=-0.08:enable='between(t,86.368,89.071)+between(t,106.284,107.693)',subtitles=subs.ass:fontsdir=../fonts,format=yuv420p
+11-28 18:19:51 end exit 0 133s

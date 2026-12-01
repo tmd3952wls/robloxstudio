@@ -1,0 +1,368 @@
+﻿[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Word,Jua,120,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,3.5,0,5,80,80,0,1
+Style: Shadow,Jua,120,&H1A000000,&H1A000000,&H1A000000,&H00000000,0,0,0,0,100,100,0,0,1,3.5,0,5,80,80,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.01,0:00:00.66,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}One morning
+Dialogue: 1,0:00:00.01,0:00:00.66,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}One morning
+Dialogue: 0,0:00:00.82,0:00:01.07,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}I
+Dialogue: 1,0:00:00.82,0:00:01.07,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}I
+Dialogue: 0,0:00:01.07,0:00:01.84,Shadow,,0,0,0,,{\pos(548,1408)\blur4\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)\fs86}got a superpower
+Dialogue: 1,0:00:01.07,0:00:01.84,Word,,0,0,0,,{\pos(540,1400)\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)\fs86\c&H0000E1FF&}got a superpower
+Dialogue: 0,0:00:02.23,0:00:02.61,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}Any girl
+Dialogue: 1,0:00:02.23,0:00:02.61,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}Any girl
+Dialogue: 0,0:00:02.61,0:00:03.34,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}who liked me
+Dialogue: 1,0:00:02.61,0:00:03.34,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}who liked me
+Dialogue: 0,0:00:03.34,0:00:04.05,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)\fs98}above her head
+Dialogue: 1,0:00:03.34,0:00:04.05,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)\fs98}above her head
+Dialogue: 0,0:00:04.16,0:00:04.60,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}I could see
+Dialogue: 1,0:00:04.16,0:00:04.60,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}I could see
+Dialogue: 0,0:00:04.60,0:00:05.54,Shadow,,0,0,0,,{\pos(548,1408)\blur4\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)\fs121}a red heart
+Dialogue: 1,0:00:04.60,0:00:05.54,Word,,0,0,0,,{\pos(540,1400)\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)\fs121\c&H002E2EFF&}a red heart
+Dialogue: 0,0:00:05.54,0:00:06.18,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)\fs97}The first heart
+Dialogue: 1,0:00:05.54,0:00:06.18,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)\fs97}The first heart
+Dialogue: 0,0:00:06.18,0:00:07.06,Shadow,,0,0,0,,{\pos(548,1408)\blur4\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)\fs100}Class rep Yuna
+Dialogue: 1,0:00:06.18,0:00:07.06,Word,,0,0,0,,{\pos(540,1400)\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)\fs100\c&H0000E1FF&}Class rep Yuna
+Dialogue: 0,0:00:07.17,0:00:07.84,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}The second
+Dialogue: 1,0:00:07.17,0:00:07.84,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}The second
+Dialogue: 0,0:00:07.84,0:00:08.26,Shadow,,0,0,0,,{\pos(548,1408)\blur4\fs138\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)}Minji
+Dialogue: 1,0:00:07.84,0:00:08.26,Word,,0,0,0,,{\pos(540,1400)\fs138\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)\c&H0000E1FF&}Minji
+Dialogue: 0,0:00:08.26,0:00:08.85,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}next class
+Dialogue: 1,0:00:08.26,0:00:08.85,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}next class
+Dialogue: 0,0:00:08.96,0:00:09.55,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}A third
+Dialogue: 1,0:00:08.96,0:00:09.55,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}A third
+Dialogue: 0,0:00:09.55,0:00:10.33,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}a fourth
+Dialogue: 1,0:00:09.55,0:00:10.33,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}a fourth
+Dialogue: 0,0:00:10.33,0:00:10.61,Shadow,,0,0,0,,{\pos(548,1408)\blur4\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)\fs130}Hearts filled
+Dialogue: 1,0:00:10.33,0:00:10.61,Word,,0,0,0,,{\pos(540,1400)\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)\fs130\c&H002E2EFF&}Hearts filled
+Dialogue: 0,0:00:10.61,0:00:11.26,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}the school
+Dialogue: 1,0:00:10.61,0:00:11.26,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}the school
+Dialogue: 0,0:00:11.44,0:00:11.76,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}The hearts
+Dialogue: 1,0:00:11.44,0:00:11.76,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}The hearts
+Dialogue: 0,0:00:11.76,0:00:12.48,Shadow,,0,0,0,,{\pos(548,1408)\blur4\fs138\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)}had rules
+Dialogue: 1,0:00:11.76,0:00:12.48,Word,,0,0,0,,{\pos(540,1400)\fs138\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)\c&H0000E1FF&}had rules
+Dialogue: 0,0:00:12.94,0:00:13.34,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)\fs111}When a crush
+Dialogue: 1,0:00:12.94,0:00:13.34,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)\fs111}When a crush
+Dialogue: 0,0:00:13.34,0:00:14.02,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}begins
+Dialogue: 1,0:00:13.34,0:00:14.02,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}begins
+Dialogue: 0,0:00:14.02,0:00:14.99,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)\fs111}a small heart
+Dialogue: 1,0:00:14.02,0:00:14.99,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)\fs111}a small heart
+Dialogue: 0,0:00:14.99,0:00:15.23,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}The more
+Dialogue: 1,0:00:14.99,0:00:15.23,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}The more
+Dialogue: 0,0:00:15.23,0:00:15.94,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)\fs117}she likes you
+Dialogue: 1,0:00:15.23,0:00:15.94,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)\fs117}she likes you
+Dialogue: 0,0:00:15.94,0:00:16.35,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}the bigger
+Dialogue: 1,0:00:15.94,0:00:16.35,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}the bigger
+Dialogue: 0,0:00:16.35,0:00:16.91,Shadow,,0,0,0,,{\pos(548,1408)\blur4\fs138\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)}and higher
+Dialogue: 1,0:00:16.35,0:00:16.91,Word,,0,0,0,,{\pos(540,1400)\fs138\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)\c&H0000E1FF&}and higher
+Dialogue: 0,0:00:16.91,0:00:17.61,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}it gets
+Dialogue: 1,0:00:16.91,0:00:17.61,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}it gets
+Dialogue: 0,0:00:17.79,0:00:18.22,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)\fs119}Disappointment
+Dialogue: 1,0:00:17.79,0:00:18.22,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)\fs119}Disappointment
+Dialogue: 0,0:00:18.22,0:00:18.95,Shadow,,0,0,0,,{\pos(548,1408)\blur4\fs138\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)}cracks it
+Dialogue: 1,0:00:18.22,0:00:18.95,Word,,0,0,0,,{\pos(540,1400)\fs138\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)\c&H002E2EFF&}cracks it
+Dialogue: 0,0:00:18.95,0:00:19.78,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)\fs94}When love fades
+Dialogue: 1,0:00:18.95,0:00:19.78,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)\fs94}When love fades
+Dialogue: 0,0:00:19.90,0:00:20.58,Shadow,,0,0,0,,{\pos(548,1408)\blur4\fs138\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)}it shatters
+Dialogue: 1,0:00:19.90,0:00:20.58,Word,,0,0,0,,{\pos(540,1400)\fs138\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)\c&H002E2EFF&}it shatters
+Dialogue: 0,0:00:20.81,0:00:21.78,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)\fs88}And these hearts
+Dialogue: 1,0:00:20.81,0:00:21.78,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)\fs88}And these hearts
+Dialogue: 0,0:00:21.78,0:00:22.29,Shadow,,0,0,0,,{\pos(548,1408)\blur4\fs138\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)}only I
+Dialogue: 1,0:00:21.78,0:00:22.29,Word,,0,0,0,,{\pos(540,1400)\fs138\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)\c&H0000E1FF&}only I
+Dialogue: 0,0:00:22.29,0:00:22.95,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)\fs103}could see them
+Dialogue: 1,0:00:22.29,0:00:22.95,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)\fs103}could see them
+Dialogue: 0,0:00:22.95,0:00:23.84,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)\fs101}From that day
+Dialogue: 1,0:00:22.95,0:00:23.84,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)\fs101}From that day
+Dialogue: 0,0:00:23.84,0:00:24.86,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)\fs111}school changed
+Dialogue: 1,0:00:23.84,0:00:24.86,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)\fs111}school changed
+Dialogue: 0,0:00:24.86,0:00:25.58,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}I walk past
+Dialogue: 1,0:00:24.86,0:00:25.58,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}I walk past
+Dialogue: 0,0:00:25.72,0:00:26.06,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}pop
+Dialogue: 1,0:00:25.72,0:00:26.06,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}pop
+Dialogue: 0,0:00:26.23,0:00:27.11,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}I say hi
+Dialogue: 1,0:00:26.23,0:00:27.11,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}I say hi
+Dialogue: 0,0:00:27.11,0:00:27.88,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}pop pop
+Dialogue: 1,0:00:27.11,0:00:27.88,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}pop pop
+Dialogue: 0,0:00:28.33,0:00:28.66,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}Wait
+Dialogue: 1,0:00:28.33,0:00:28.66,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}Wait
+Dialogue: 0,0:00:28.66,0:00:29.48,Shadow,,0,0,0,,{\pos(548,1408)\blur4\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)\fs118}am I popular
+Dialogue: 1,0:00:28.66,0:00:29.48,Word,,0,0,0,,{\pos(540,1400)\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)\fs118\c&H0000E1FF&}am I popular
+Dialogue: 0,0:00:29.86,0:00:30.28,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)\fs103}But there was
+Dialogue: 1,0:00:29.86,0:00:30.28,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)\fs103}But there was
+Dialogue: 0,0:00:30.28,0:00:31.16,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}one girl
+Dialogue: 1,0:00:30.28,0:00:31.16,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}one girl
+Dialogue: 0,0:00:31.29,0:00:32.25,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)\fs107}with no heart
+Dialogue: 1,0:00:31.29,0:00:32.25,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)\fs107}with no heart
+Dialogue: 0,0:00:32.55,0:00:33.00,Shadow,,0,0,0,,{\pos(548,1408)\blur4\fs138\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)}Sia
+Dialogue: 1,0:00:32.55,0:00:33.00,Word,,0,0,0,,{\pos(540,1400)\fs138\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)\c&H0000E1FF&}Sia
+Dialogue: 0,0:00:33.18,0:00:33.60,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}My neighbor
+Dialogue: 1,0:00:33.18,0:00:33.60,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}My neighbor
+Dialogue: 0,0:00:33.60,0:00:34.52,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)\fs91}since kindergarten
+Dialogue: 1,0:00:33.60,0:00:34.52,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)\fs91}since kindergarten
+Dialogue: 0,0:00:34.88,0:00:35.92,Shadow,,0,0,0,,{\pos(548,1408)\blur4\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)\fs104}my best friend
+Dialogue: 1,0:00:34.88,0:00:35.92,Word,,0,0,0,,{\pos(540,1400)\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)\fs104\c&H0000E1FF&}my best friend
+Dialogue: 0,0:00:36.19,0:00:36.53,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}We walked
+Dialogue: 1,0:00:36.19,0:00:36.53,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}We walked
+Dialogue: 0,0:00:36.53,0:00:36.95,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}to school
+Dialogue: 1,0:00:36.53,0:00:36.95,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}to school
+Dialogue: 0,0:00:36.95,0:00:37.51,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}together
+Dialogue: 1,0:00:36.95,0:00:37.51,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}together
+Dialogue: 0,0:00:37.66,0:00:38.12,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}ate lunch
+Dialogue: 1,0:00:37.66,0:00:38.12,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}ate lunch
+Dialogue: 0,0:00:38.12,0:00:38.72,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}together
+Dialogue: 1,0:00:38.12,0:00:38.72,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}together
+Dialogue: 0,0:00:39.08,0:00:39.60,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}walked home
+Dialogue: 1,0:00:39.08,0:00:39.60,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}walked home
+Dialogue: 0,0:00:39.60,0:00:40.18,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}together
+Dialogue: 1,0:00:39.60,0:00:40.18,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}together
+Dialogue: 0,0:00:40.18,0:00:40.51,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}but above
+Dialogue: 1,0:00:40.18,0:00:40.51,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}but above
+Dialogue: 0,0:00:40.51,0:00:41.50,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}Sia's head
+Dialogue: 1,0:00:40.51,0:00:41.50,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}Sia's head
+Dialogue: 0,0:00:41.50,0:00:41.99,Shadow,,0,0,0,,{\pos(548,1408)\blur4\fs138\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)}nothing
+Dialogue: 1,0:00:41.50,0:00:41.99,Word,,0,0,0,,{\pos(540,1400)\fs138\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)\c&H002E2EFF&}nothing
+Dialogue: 0,0:00:42.24,0:00:43.03,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}Back then
+Dialogue: 1,0:00:42.24,0:00:43.03,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}Back then
+Dialogue: 0,0:00:43.03,0:00:43.84,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)\fs96}the morning sky
+Dialogue: 1,0:00:43.03,0:00:43.84,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)\fs96}the morning sky
+Dialogue: 0,0:00:43.95,0:00:44.89,Shadow,,0,0,0,,{\pos(548,1408)\blur4\fs138\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)}glowed red
+Dialogue: 1,0:00:43.95,0:00:44.89,Word,,0,0,0,,{\pos(540,1400)\fs138\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)\c&H002E2EFF&}glowed red
+Dialogue: 0,0:00:45.10,0:00:45.70,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)\fs104}I thought hers
+Dialogue: 1,0:00:45.10,0:00:45.70,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)\fs104}I thought hers
+Dialogue: 0,0:00:45.70,0:00:46.86,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)\fs108}was just late
+Dialogue: 1,0:00:45.70,0:00:46.86,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)\fs108}was just late
+Dialogue: 0,0:00:46.86,0:00:47.42,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}So I tried
+Dialogue: 1,0:00:46.86,0:00:47.42,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}So I tried
+Dialogue: 0,0:00:47.42,0:00:48.08,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}compliments
+Dialogue: 1,0:00:47.42,0:00:48.08,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}compliments
+Dialogue: 0,0:00:48.38,0:00:48.72,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}Your hair
+Dialogue: 1,0:00:48.38,0:00:48.72,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}Your hair
+Dialogue: 0,0:00:48.72,0:00:49.72,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)\fs93}looks nice today
+Dialogue: 1,0:00:48.72,0:00:49.72,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)\fs93}looks nice today
+Dialogue: 0,0:00:49.97,0:00:50.49,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}What
+Dialogue: 1,0:00:49.97,0:00:50.49,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}What
+Dialogue: 0,0:00:50.49,0:00:51.35,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}I tried gifts
+Dialogue: 1,0:00:50.49,0:00:51.35,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}I tried gifts
+Dialogue: 0,0:00:51.48,0:00:51.90,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}Thanks
+Dialogue: 1,0:00:51.48,0:00:51.90,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}Thanks
+Dialogue: 0,0:00:52.19,0:00:52.73,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}Still
+Dialogue: 1,0:00:52.19,0:00:52.73,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}Still
+Dialogue: 0,0:00:52.85,0:00:53.55,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}no heart
+Dialogue: 1,0:00:52.85,0:00:53.55,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}no heart
+Dialogue: 0,0:00:53.89,0:00:54.57,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)\fs117}Everyone else
+Dialogue: 1,0:00:53.89,0:00:54.57,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)\fs117}Everyone else
+Dialogue: 0,0:00:54.57,0:00:55.14,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}had one
+Dialogue: 1,0:00:54.57,0:00:55.14,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}had one
+Dialogue: 0,0:00:55.34,0:00:55.74,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}so why
+Dialogue: 1,0:00:55.34,0:00:55.74,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}so why
+Dialogue: 0,0:00:55.74,0:00:56.36,Shadow,,0,0,0,,{\pos(548,1408)\blur4\fs138\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)}not you
+Dialogue: 1,0:00:55.74,0:00:56.36,Word,,0,0,0,,{\pos(540,1400)\fs138\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)\c&H002E2EFF&}not you
+Dialogue: 0,0:00:56.49,0:00:57.12,Shadow,,0,0,0,,{\pos(548,1408)\blur4\fs138\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)}It hurt
+Dialogue: 1,0:00:56.49,0:00:57.12,Word,,0,0,0,,{\pos(540,1400)\fs138\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)\c&H002E2EFF&}It hurt
+Dialogue: 0,0:00:57.12,0:00:57.67,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)\fs115}So I started
+Dialogue: 1,0:00:57.12,0:00:57.67,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)\fs115}So I started
+Dialogue: 0,0:00:57.67,0:00:58.67,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}avoiding Sia
+Dialogue: 1,0:00:57.67,0:00:58.67,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}avoiding Sia
+Dialogue: 0,0:00:58.67,0:00:59.26,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}I left early
+Dialogue: 1,0:00:58.67,0:00:59.26,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}I left early
+Dialogue: 0,0:00:59.26,0:00:59.89,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)\fs100}in the mornings
+Dialogue: 1,0:00:59.26,0:00:59.89,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)\fs100}in the mornings
+Dialogue: 0,0:01:00.11,0:01:00.51,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}ate lunch
+Dialogue: 1,0:01:00.11,0:01:00.51,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}ate lunch
+Dialogue: 0,0:01:00.51,0:01:01.39,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)\fs100}with other kids
+Dialogue: 1,0:01:00.51,0:01:01.39,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)\fs100}with other kids
+Dialogue: 0,0:01:01.53,0:01:02.06,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)\fs93}and walked home
+Dialogue: 1,0:01:01.53,0:01:02.06,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)\fs93}and walked home
+Dialogue: 0,0:01:02.06,0:01:02.54,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}alone
+Dialogue: 1,0:01:02.06,0:01:02.54,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}alone
+Dialogue: 0,0:01:02.54,0:01:02.98,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}Haru
+Dialogue: 1,0:01:02.54,0:01:02.98,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}Haru
+Dialogue: 0,0:01:02.98,0:01:03.36,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)\fs119}what's wrong
+Dialogue: 1,0:01:02.98,0:01:03.36,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)\fs119}what's wrong
+Dialogue: 0,0:01:03.36,0:01:03.91,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}lately
+Dialogue: 1,0:01:03.36,0:01:03.91,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}lately
+Dialogue: 0,0:01:03.91,0:01:04.39,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}Nothing
+Dialogue: 1,0:01:03.91,0:01:04.39,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}Nothing
+Dialogue: 0,0:01:04.39,0:01:04.86,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}I just don't
+Dialogue: 1,0:01:04.39,0:01:04.86,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}I just don't
+Dialogue: 0,0:01:04.86,0:01:05.24,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}want to be
+Dialogue: 1,0:01:04.86,0:01:05.24,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}want to be
+Dialogue: 0,0:01:05.24,0:01:05.82,Shadow,,0,0,0,,{\pos(548,1408)\blur4\fs138\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)}around you
+Dialogue: 1,0:01:05.24,0:01:05.82,Word,,0,0,0,,{\pos(540,1400)\fs138\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)\c&H002E2EFF&}around you
+Dialogue: 0,0:01:05.82,0:01:06.17,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}The moment
+Dialogue: 1,0:01:05.82,0:01:06.17,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}The moment
+Dialogue: 0,0:01:06.17,0:01:06.93,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}I said it
+Dialogue: 1,0:01:06.17,0:01:06.93,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}I said it
+Dialogue: 0,0:01:06.93,0:01:08.09,Shadow,,0,0,0,,{\pos(548,1408)\blur4\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)\fs93}Sia's face froze
+Dialogue: 1,0:01:06.93,0:01:08.09,Word,,0,0,0,,{\pos(540,1400)\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)\fs93\c&H002E2EFF&}Sia's face froze
+Dialogue: 0,0:01:08.24,0:01:08.67,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)\fs107}Then something
+Dialogue: 1,0:01:08.24,0:01:08.67,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)\fs107}Then something
+Dialogue: 0,0:01:08.67,0:01:09.72,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)\fs94}strange happened
+Dialogue: 1,0:01:08.67,0:01:09.72,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)\fs94}strange happened
+Dialogue: 0,0:01:09.72,0:01:10.33,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}Yuna's heart
+Dialogue: 1,0:01:09.72,0:01:10.33,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}Yuna's heart
+Dialogue: 0,0:01:10.33,0:01:11.01,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)\fs98}as she watched
+Dialogue: 1,0:01:10.33,0:01:11.01,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)\fs98}as she watched
+Dialogue: 0,0:01:11.13,0:01:11.66,Shadow,,0,0,0,,{\pos(548,1408)\blur4\fs138\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)}cracked
+Dialogue: 1,0:01:11.13,0:01:11.66,Word,,0,0,0,,{\pos(540,1400)\fs138\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)\c&H002E2EFF&}cracked
+Dialogue: 0,0:01:11.92,0:01:12.86,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)\fs89}Minji's heart too
+Dialogue: 1,0:01:11.92,0:01:12.86,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)\fs89}Minji's heart too
+Dialogue: 0,0:01:12.86,0:01:13.28,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}and everyone
+Dialogue: 1,0:01:12.86,0:01:13.28,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}and everyone
+Dialogue: 0,0:01:13.28,0:01:13.88,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}else's
+Dialogue: 1,0:01:13.28,0:01:13.88,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}else's
+Dialogue: 0,0:01:13.88,0:01:14.09,Shadow,,0,0,0,,{\pos(548,1408)\blur4\fs138\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)}broke
+Dialogue: 1,0:01:13.88,0:01:14.09,Word,,0,0,0,,{\pos(540,1400)\fs138\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)\c&H002E2EFF&}broke
+Dialogue: 0,0:01:14.09,0:01:15.31,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}one by one
+Dialogue: 1,0:01:14.09,0:01:15.31,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}one by one
+Dialogue: 0,0:01:15.31,0:01:15.85,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)\fs119}They had all
+Dialogue: 1,0:01:15.31,0:01:15.85,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)\fs119}They had all
+Dialogue: 0,0:01:15.85,0:01:16.47,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)\fs116}been watching
+Dialogue: 1,0:01:15.85,0:01:16.47,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)\fs116}been watching
+Dialogue: 0,0:01:16.47,0:01:17.08,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)\fs106}how I treated
+Dialogue: 1,0:01:16.47,0:01:17.08,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)\fs106}how I treated
+Dialogue: 0,0:01:17.08,0:01:18.04,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)\fs104}my best friend
+Dialogue: 1,0:01:17.08,0:01:18.04,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)\fs104}my best friend
+Dialogue: 0,0:01:18.04,0:01:19.18,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}so cruelly
+Dialogue: 1,0:01:18.04,0:01:19.18,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}so cruelly
+Dialogue: 0,0:01:19.18,0:01:19.70,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}Soon
+Dialogue: 1,0:01:19.18,0:01:19.70,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}Soon
+Dialogue: 0,0:01:19.70,0:01:20.50,Shadow,,0,0,0,,{\pos(548,1408)\blur4\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)\fs104}not one heart
+Dialogue: 1,0:01:19.70,0:01:20.50,Word,,0,0,0,,{\pos(540,1400)\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)\fs104\c&H002E2EFF&}not one heart
+Dialogue: 0,0:01:20.50,0:01:21.17,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}was left
+Dialogue: 1,0:01:20.50,0:01:21.17,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}was left
+Dialogue: 0,0:01:21.17,0:01:22.14,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)\fs83}A few days later
+Dialogue: 1,0:01:21.17,0:01:22.14,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)\fs83}A few days later
+Dialogue: 0,0:01:22.14,0:01:22.79,Shadow,,0,0,0,,{\pos(548,1408)\blur4\fs138\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)}it poured
+Dialogue: 1,0:01:22.14,0:01:22.79,Word,,0,0,0,,{\pos(540,1400)\fs138\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)\c&H0000E1FF&}it poured
+Dialogue: 0,0:01:22.89,0:01:24.00,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)\fs84}I had no umbrella
+Dialogue: 1,0:01:22.89,0:01:24.00,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)\fs84}I had no umbrella
+Dialogue: 0,0:01:24.00,0:01:24.72,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)\fs117}Everyone left
+Dialogue: 1,0:01:24.00,0:01:24.72,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)\fs117}Everyone left
+Dialogue: 0,0:01:24.72,0:01:25.63,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)\fs97}sharing umbrellas
+Dialogue: 1,0:01:24.72,0:01:25.63,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)\fs97}sharing umbrellas
+Dialogue: 0,0:01:25.63,0:01:26.09,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}and I stood
+Dialogue: 1,0:01:25.63,0:01:26.09,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}and I stood
+Dialogue: 0,0:01:26.09,0:01:26.86,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}there alone
+Dialogue: 1,0:01:26.09,0:01:26.86,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}there alone
+Dialogue: 0,0:01:27.06,0:01:27.42,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}Then
+Dialogue: 1,0:01:27.06,0:01:27.42,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}Then
+Dialogue: 0,0:01:27.42,0:01:27.87,Shadow,,0,0,0,,{\pos(548,1408)\blur4\fs138\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)}an umbrella
+Dialogue: 1,0:01:27.42,0:01:27.87,Word,,0,0,0,,{\pos(540,1400)\fs138\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)\c&H0000E1FF&}an umbrella
+Dialogue: 0,0:01:27.87,0:01:28.29,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}appeared
+Dialogue: 1,0:01:27.87,0:01:28.29,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}appeared
+Dialogue: 0,0:01:28.29,0:01:29.25,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)\fs110}over my head
+Dialogue: 1,0:01:28.29,0:01:29.25,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)\fs110}over my head
+Dialogue: 0,0:01:29.61,0:01:30.26,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}It was Sia
+Dialogue: 1,0:01:29.61,0:01:30.26,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}It was Sia
+Dialogue: 0,0:01:30.26,0:01:30.54,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}Forgot
+Dialogue: 1,0:01:30.26,0:01:30.54,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}Forgot
+Dialogue: 0,0:01:30.54,0:01:31.05,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}your umbrella
+Dialogue: 1,0:01:30.54,0:01:31.05,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}your umbrella
+Dialogue: 0,0:01:31.05,0:01:31.50,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}again
+Dialogue: 1,0:01:31.05,0:01:31.50,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}again
+Dialogue: 0,0:01:31.74,0:01:32.80,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)\fs93}Every rainy day
+Dialogue: 1,0:01:31.74,0:01:32.80,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)\fs93}Every rainy day
+Dialogue: 0,0:01:33.42,0:01:33.68,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}one of
+Dialogue: 1,0:01:33.42,0:01:33.68,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}one of
+Dialogue: 0,0:01:33.68,0:01:34.32,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)\fs109}Sia's shoulders
+Dialogue: 1,0:01:33.68,0:01:34.32,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)\fs109}Sia's shoulders
+Dialogue: 0,0:01:34.32,0:01:35.27,Shadow,,0,0,0,,{\pos(548,1408)\blur4\fs138\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)}got soaked
+Dialogue: 1,0:01:34.32,0:01:35.27,Word,,0,0,0,,{\pos(540,1400)\fs138\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)\c&H0000E1FF&}got soaked
+Dialogue: 0,0:01:35.27,0:01:35.77,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}from tilting
+Dialogue: 1,0:01:35.27,0:01:35.77,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}from tilting
+Dialogue: 0,0:01:35.77,0:01:36.27,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}the umbrella
+Dialogue: 1,0:01:35.77,0:01:36.27,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}the umbrella
+Dialogue: 0,0:01:36.27,0:01:36.75,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}to me
+Dialogue: 1,0:01:36.27,0:01:36.75,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}to me
+Dialogue: 0,0:01:36.75,0:01:37.25,Shadow,,0,0,0,,{\pos(548,1408)\blur4\fs138\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)}I'm sorry
+Dialogue: 1,0:01:36.75,0:01:37.25,Word,,0,0,0,,{\pos(540,1400)\fs138\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)\c&H0000E1FF&}I'm sorry
+Dialogue: 0,0:01:37.25,0:01:37.69,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}Sia
+Dialogue: 1,0:01:37.25,0:01:37.69,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}Sia
+Dialogue: 0,0:01:37.69,0:01:38.32,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)\fs116}As I said it
+Dialogue: 1,0:01:37.69,0:01:38.32,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)\fs116}As I said it
+Dialogue: 0,0:01:38.32,0:01:39.19,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)\fs110}and looked up
+Dialogue: 1,0:01:38.32,0:01:39.19,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)\fs110}and looked up
+Dialogue: 0,0:01:39.19,0:01:39.75,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)\fs100}the rain looked
+Dialogue: 1,0:01:39.19,0:01:39.75,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)\fs100}the rain looked
+Dialogue: 0,0:01:39.75,0:01:40.41,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}strange
+Dialogue: 1,0:01:39.75,0:01:40.41,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}strange
+Dialogue: 0,0:01:40.52,0:01:41.13,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)\fs100}The rain falling
+Dialogue: 1,0:01:40.52,0:01:41.13,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)\fs100}The rain falling
+Dialogue: 0,0:01:41.13,0:01:41.99,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)\fs114}from the sky
+Dialogue: 1,0:01:41.13,0:01:41.99,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)\fs114}from the sky
+Dialogue: 0,0:01:41.99,0:01:42.85,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}was sparkling
+Dialogue: 1,0:01:41.99,0:01:42.85,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}was sparkling
+Dialogue: 0,0:01:42.85,0:01:43.47,Shadow,,0,0,0,,{\pos(548,1408)\blur4\fs138\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)}pink
+Dialogue: 1,0:01:42.85,0:01:43.47,Word,,0,0,0,,{\pos(540,1400)\fs138\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)\c&H002E2EFF&}pink
+Dialogue: 0,0:01:43.73,0:01:44.24,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}The moment
+Dialogue: 1,0:01:43.73,0:01:44.24,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}The moment
+Dialogue: 0,0:01:44.24,0:01:44.77,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}I looked up
+Dialogue: 1,0:01:44.24,0:01:44.77,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}I looked up
+Dialogue: 0,0:01:44.77,0:01:45.66,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)\fs88}past the umbrella
+Dialogue: 1,0:01:44.77,0:01:45.66,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)\fs88}past the umbrella
+Dialogue: 0,0:01:45.66,0:01:46.14,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}I stopped
+Dialogue: 1,0:01:45.66,0:01:46.14,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}I stopped
+Dialogue: 0,0:01:46.14,0:01:46.82,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}breathing
+Dialogue: 1,0:01:46.14,0:01:46.82,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}breathing
+Dialogue: 0,0:01:46.82,0:01:47.06,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}Covering
+Dialogue: 1,0:01:46.82,0:01:47.06,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}Covering
+Dialogue: 0,0:01:47.06,0:01:48.07,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)\fs109}the whole sky
+Dialogue: 1,0:01:47.06,0:01:48.07,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)\fs109}the whole sky
+Dialogue: 0,0:01:48.07,0:01:48.62,Shadow,,0,0,0,,{\pos(548,1408)\blur4\fs138\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)}a giant
+Dialogue: 1,0:01:48.07,0:01:48.62,Word,,0,0,0,,{\pos(540,1400)\fs138\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)\c&H0000E1FF&}a giant
+Dialogue: 0,0:01:48.62,0:01:49.55,Shadow,,0,0,0,,{\pos(548,1408)\blur4\fs138\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)}red heart
+Dialogue: 1,0:01:48.62,0:01:49.55,Word,,0,0,0,,{\pos(540,1400)\fs138\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)\c&H002E2EFF&}red heart
+Dialogue: 0,0:01:49.74,0:01:50.48,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}So big
+Dialogue: 1,0:01:49.74,0:01:50.48,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}So big
+Dialogue: 0,0:01:50.48,0:01:51.40,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}so high
+Dialogue: 1,0:01:50.48,0:01:51.40,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}so high
+Dialogue: 0,0:01:51.40,0:01:51.92,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}I'd never
+Dialogue: 1,0:01:51.40,0:01:51.92,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}I'd never
+Dialogue: 0,0:01:51.92,0:01:52.73,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}noticed it
+Dialogue: 1,0:01:51.92,0:01:52.73,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}noticed it
+Dialogue: 0,0:01:52.85,0:01:53.45,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}Every red
+Dialogue: 1,0:01:52.85,0:01:53.45,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}Every red
+Dialogue: 0,0:01:53.45,0:01:54.15,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}morning sky
+Dialogue: 1,0:01:53.45,0:01:54.15,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}morning sky
+Dialogue: 0,0:01:54.15,0:01:55.39,Shadow,,0,0,0,,{\pos(548,1408)\blur4\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)\fs94}was Sia's heart
+Dialogue: 1,0:01:54.15,0:01:55.39,Word,,0,0,0,,{\pos(540,1400)\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)\fs94\c&H002E2EFF&}was Sia's heart
+Dialogue: 0,0:01:55.58,0:01:56.05,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}Dummy
+Dialogue: 1,0:01:55.58,0:01:56.05,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}Dummy
+Dialogue: 0,0:01:56.05,0:01:56.30,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}Took you
+Dialogue: 1,0:01:56.05,0:01:56.30,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}Took you
+Dialogue: 0,0:01:56.30,0:01:56.91,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}long enough
+Dialogue: 1,0:01:56.30,0:01:56.91,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}long enough
+Dialogue: 0,0:01:57.07,0:01:57.79,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)\fs111}Then Sia held
+Dialogue: 1,0:01:57.07,0:01:57.79,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)\fs111}Then Sia held
+Dialogue: 0,0:01:57.79,0:01:58.78,Shadow,,0,0,0,,{\pos(548,1408)\blur4\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)\fs108}my hand tight
+Dialogue: 1,0:01:57.79,0:01:58.78,Word,,0,0,0,,{\pos(540,1400)\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)\fs108\c&H0000E1FF&}my hand tight
+Dialogue: 0,0:01:58.88,0:01:59.30,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}Come on
+Dialogue: 1,0:01:58.88,0:01:59.30,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}Come on
+Dialogue: 0,0:01:59.30,0:01:59.77,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}let's go
+Dialogue: 1,0:01:59.30,0:01:59.77,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}let's go
+Dialogue: 0,0:01:59.77,0:02:00.71,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)\fs83}On the way home
+Dialogue: 1,0:01:59.77,0:02:00.71,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)\fs83}On the way home
+Dialogue: 0,0:02:00.71,0:02:01.22,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}my reflection
+Dialogue: 1,0:02:00.71,0:02:01.22,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}my reflection
+Dialogue: 0,0:02:01.22,0:02:01.94,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}in a puddle
+Dialogue: 1,0:02:01.22,0:02:01.94,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}in a puddle
+Dialogue: 0,0:02:01.94,0:02:02.54,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)\fs100}Above my head
+Dialogue: 1,0:02:01.94,0:02:02.54,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)\fs100}Above my head
+Dialogue: 0,0:02:02.54,0:02:02.97,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}too
+Dialogue: 1,0:02:02.54,0:02:02.97,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}too
+Dialogue: 0,0:02:02.97,0:02:03.33,Shadow,,0,0,0,,{\pos(548,1408)\blur4\fs138\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)}a heart
+Dialogue: 1,0:02:02.97,0:02:03.33,Word,,0,0,0,,{\pos(540,1400)\fs138\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)\c&H002E2EFF&}a heart
+Dialogue: 0,0:02:03.33,0:02:04.13,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}was rising
+Dialogue: 1,0:02:03.33,0:02:04.13,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}was rising
+Dialogue: 0,0:02:04.13,0:02:05.07,Shadow,,0,0,0,,{\pos(548,1408)\blur4\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)\fs129}A huge one
+Dialogue: 1,0:02:04.13,0:02:05.07,Word,,0,0,0,,{\pos(540,1400)\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)\fs129\c&H0000E1FF&}A huge one

@@ -1,0 +1,416 @@
+﻿[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Word,Jua,120,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,3.5,0,5,80,80,0,1
+Style: Shadow,Jua,120,&H1A000000,&H1A000000,&H1A000000,&H00000000,0,0,0,0,100,100,0,0,1,3.5,0,5,80,80,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.01,0:00:00.83,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}어느 날 아침
+Dialogue: 1,0:00:00.01,0:00:00.83,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}어느 날 아침
+Dialogue: 0,0:00:00.83,0:00:01.19,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}나한테
+Dialogue: 1,0:00:00.83,0:00:01.19,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}나한테
+Dialogue: 0,0:00:01.19,0:00:01.67,Shadow,,0,0,0,,{\pos(548,1408)\blur4\fs138\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)}초능력이
+Dialogue: 1,0:00:01.19,0:00:01.67,Word,,0,0,0,,{\pos(540,1400)\fs138\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)\c&H0000E1FF&}초능력이
+Dialogue: 0,0:00:01.67,0:00:02.23,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}생겼어
+Dialogue: 1,0:00:01.67,0:00:02.23,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}생겼어
+Dialogue: 0,0:00:02.23,0:00:03.05,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)\fs112}나를 좋아하게 된
+Dialogue: 1,0:00:02.23,0:00:03.05,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)\fs112}나를 좋아하게 된
+Dialogue: 0,0:00:03.05,0:00:03.53,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}여자애
+Dialogue: 1,0:00:03.05,0:00:03.53,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}여자애
+Dialogue: 0,0:00:03.53,0:00:04.11,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}머리 위에
+Dialogue: 1,0:00:03.53,0:00:04.11,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}머리 위에
+Dialogue: 0,0:00:04.11,0:00:04.81,Shadow,,0,0,0,,{\pos(548,1408)\blur4\fs138\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)}빨간 하트가
+Dialogue: 1,0:00:04.11,0:00:04.81,Word,,0,0,0,,{\pos(540,1400)\fs138\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)\c&H002E2EFF&}빨간 하트가
+Dialogue: 0,0:00:04.81,0:00:05.49,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}보이는 능력
+Dialogue: 1,0:00:04.81,0:00:05.49,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}보이는 능력
+Dialogue: 0,0:00:05.49,0:00:06.39,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}첫 번째 하트는
+Dialogue: 1,0:00:05.49,0:00:06.39,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}첫 번째 하트는
+Dialogue: 0,0:00:06.39,0:00:07.15,Shadow,,0,0,0,,{\pos(548,1408)\blur4\fs138\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)}반장 유나
+Dialogue: 1,0:00:06.39,0:00:07.15,Word,,0,0,0,,{\pos(540,1400)\fs138\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)\c&H0000E1FF&}반장 유나
+Dialogue: 0,0:00:07.15,0:00:07.81,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}두 번째는
+Dialogue: 1,0:00:07.15,0:00:07.81,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}두 번째는
+Dialogue: 0,0:00:07.81,0:00:08.67,Shadow,,0,0,0,,{\pos(548,1408)\blur4\fs138\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)}옆 반 민지
+Dialogue: 1,0:00:07.81,0:00:08.67,Word,,0,0,0,,{\pos(540,1400)\fs138\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)\c&H0000E1FF&}옆 반 민지
+Dialogue: 0,0:00:08.67,0:00:09.37,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}세 번째
+Dialogue: 1,0:00:08.67,0:00:09.37,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}세 번째
+Dialogue: 0,0:00:09.37,0:00:09.95,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}네 번째
+Dialogue: 1,0:00:09.37,0:00:09.95,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}네 번째
+Dialogue: 0,0:00:09.95,0:00:10.33,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}학교가
+Dialogue: 1,0:00:09.95,0:00:10.33,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}학교가
+Dialogue: 0,0:00:10.33,0:00:10.69,Shadow,,0,0,0,,{\pos(548,1408)\blur4\fs138\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)}하트로
+Dialogue: 1,0:00:10.33,0:00:10.69,Word,,0,0,0,,{\pos(540,1400)\fs138\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)\c&H002E2EFF&}하트로
+Dialogue: 0,0:00:10.69,0:00:11.41,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}가득 찼어
+Dialogue: 1,0:00:10.69,0:00:11.41,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}가득 찼어
+Dialogue: 0,0:00:11.41,0:00:12.01,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}하트에는
+Dialogue: 1,0:00:11.41,0:00:12.01,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}하트에는
+Dialogue: 0,0:00:12.01,0:00:12.43,Shadow,,0,0,0,,{\pos(548,1408)\blur4\fs138\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)}규칙이
+Dialogue: 1,0:00:12.01,0:00:12.43,Word,,0,0,0,,{\pos(540,1400)\fs138\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)\c&H0000E1FF&}규칙이
+Dialogue: 0,0:00:12.43,0:00:12.91,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}있었어
+Dialogue: 1,0:00:12.43,0:00:12.91,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}있었어
+Dialogue: 0,0:00:12.91,0:00:13.63,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)\fs118}좋아하는 마음이
+Dialogue: 1,0:00:12.91,0:00:13.63,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)\fs118}좋아하는 마음이
+Dialogue: 0,0:00:13.63,0:00:14.17,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}생기면
+Dialogue: 1,0:00:13.63,0:00:14.17,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}생기면
+Dialogue: 0,0:00:14.17,0:00:15.03,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}작은 하트
+Dialogue: 1,0:00:14.17,0:00:15.03,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}작은 하트
+Dialogue: 0,0:00:15.03,0:00:15.37,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}마음이
+Dialogue: 1,0:00:15.03,0:00:15.37,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}마음이
+Dialogue: 0,0:00:15.37,0:00:15.97,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}커질수록
+Dialogue: 1,0:00:15.37,0:00:15.97,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}커질수록
+Dialogue: 0,0:00:15.97,0:00:16.91,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}하트도 커지고
+Dialogue: 1,0:00:15.97,0:00:16.91,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}하트도 커지고
+Dialogue: 0,0:00:16.91,0:00:17.35,Shadow,,0,0,0,,{\pos(548,1408)\blur4\fs138\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)}더 높이
+Dialogue: 1,0:00:16.91,0:00:17.35,Word,,0,0,0,,{\pos(540,1400)\fs138\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)\c&H0000E1FF&}더 높이
+Dialogue: 0,0:00:17.35,0:00:17.83,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}떠올라
+Dialogue: 1,0:00:17.35,0:00:17.83,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}떠올라
+Dialogue: 0,0:00:17.83,0:00:18.43,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}실망하면
+Dialogue: 1,0:00:17.83,0:00:18.43,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}실망하면
+Dialogue: 0,0:00:18.43,0:00:19.11,Shadow,,0,0,0,,{\pos(548,1408)\blur4\fs138\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)}금이 가고
+Dialogue: 1,0:00:18.43,0:00:19.11,Word,,0,0,0,,{\pos(540,1400)\fs138\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)\c&H002E2EFF&}금이 가고
+Dialogue: 0,0:00:19.11,0:00:19.93,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}마음이 식으면
+Dialogue: 1,0:00:19.11,0:00:19.93,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}마음이 식으면
+Dialogue: 0,0:00:19.93,0:00:20.35,Shadow,,0,0,0,,{\pos(548,1408)\blur4\fs138\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)}깨져서
+Dialogue: 1,0:00:19.93,0:00:20.35,Word,,0,0,0,,{\pos(540,1400)\fs138\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)\c&H002E2EFF&}깨져서
+Dialogue: 0,0:00:20.35,0:00:20.79,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}사라져
+Dialogue: 1,0:00:20.35,0:00:20.79,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}사라져
+Dialogue: 0,0:00:20.79,0:00:21.13,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}그리고
+Dialogue: 1,0:00:20.79,0:00:21.13,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}그리고
+Dialogue: 0,0:00:21.13,0:00:21.85,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}이 하트는
+Dialogue: 1,0:00:21.13,0:00:21.85,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}이 하트는
+Dialogue: 0,0:00:21.85,0:00:22.11,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}오직
+Dialogue: 1,0:00:21.85,0:00:22.11,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}오직
+Dialogue: 0,0:00:22.11,0:00:22.63,Shadow,,0,0,0,,{\pos(548,1408)\blur4\fs138\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)}나한테만
+Dialogue: 1,0:00:22.11,0:00:22.63,Word,,0,0,0,,{\pos(540,1400)\fs138\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)\c&H0000E1FF&}나한테만
+Dialogue: 0,0:00:22.63,0:00:22.95,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}보여
+Dialogue: 1,0:00:22.63,0:00:22.95,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}보여
+Dialogue: 0,0:00:22.95,0:00:23.47,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}그날부터
+Dialogue: 1,0:00:22.95,0:00:23.47,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}그날부터
+Dialogue: 0,0:00:23.47,0:00:24.25,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}내 학교생활은
+Dialogue: 1,0:00:23.47,0:00:24.25,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}내 학교생활은
+Dialogue: 0,0:00:24.25,0:00:24.95,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}달라졌어
+Dialogue: 1,0:00:24.25,0:00:24.95,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}달라졌어
+Dialogue: 0,0:00:24.95,0:00:25.77,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)\fs118}지나가기만 해도
+Dialogue: 1,0:00:24.95,0:00:25.77,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)\fs118}지나가기만 해도
+Dialogue: 0,0:00:25.77,0:00:26.71,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}하트가 퐁
+Dialogue: 1,0:00:25.77,0:00:26.71,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}하트가 퐁
+Dialogue: 0,0:00:26.71,0:00:27.31,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}인사만 해도
+Dialogue: 1,0:00:26.71,0:00:27.31,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}인사만 해도
+Dialogue: 0,0:00:27.31,0:00:28.33,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}하트가 퐁퐁
+Dialogue: 1,0:00:27.31,0:00:28.33,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}하트가 퐁퐁
+Dialogue: 0,0:00:28.33,0:00:29.01,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}나 혹시
+Dialogue: 1,0:00:28.33,0:00:29.01,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}나 혹시
+Dialogue: 0,0:00:29.01,0:00:29.83,Shadow,,0,0,0,,{\pos(548,1408)\blur4\fs138\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)}인기 많은 거야
+Dialogue: 1,0:00:29.01,0:00:29.83,Word,,0,0,0,,{\pos(540,1400)\fs138\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)\c&H0000E1FF&}인기 많은 거야
+Dialogue: 0,0:00:29.83,0:00:30.35,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}그런데
+Dialogue: 1,0:00:29.83,0:00:30.35,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}그런데
+Dialogue: 0,0:00:30.49,0:00:31.19,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}딱 한 명
+Dialogue: 1,0:00:30.49,0:00:31.19,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}딱 한 명
+Dialogue: 0,0:00:31.19,0:00:31.61,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}하트가
+Dialogue: 1,0:00:31.19,0:00:31.61,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}하트가
+Dialogue: 0,0:00:31.61,0:00:32.17,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}안 뜨는 애가
+Dialogue: 1,0:00:31.61,0:00:32.17,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}안 뜨는 애가
+Dialogue: 0,0:00:32.17,0:00:32.73,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}있었어
+Dialogue: 1,0:00:32.17,0:00:32.73,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}있었어
+Dialogue: 0,0:00:32.73,0:00:33.15,Shadow,,0,0,0,,{\pos(548,1408)\blur4\fs138\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)}세아
+Dialogue: 1,0:00:32.73,0:00:33.15,Word,,0,0,0,,{\pos(540,1400)\fs138\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)\c&H0000E1FF&}세아
+Dialogue: 0,0:00:33.15,0:00:33.95,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}유치원 때부터
+Dialogue: 1,0:00:33.15,0:00:33.95,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}유치원 때부터
+Dialogue: 0,0:00:33.95,0:00:34.95,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)\fs112}우리 옆집에 사는
+Dialogue: 1,0:00:33.95,0:00:34.95,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)\fs112}우리 옆집에 사는
+Dialogue: 0,0:00:34.95,0:00:35.45,Shadow,,0,0,0,,{\pos(548,1408)\blur4\fs138\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)}내 제일
+Dialogue: 1,0:00:34.95,0:00:35.45,Word,,0,0,0,,{\pos(540,1400)\fs138\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)\c&H0000E1FF&}내 제일
+Dialogue: 0,0:00:35.45,0:00:36.19,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}친한 친구
+Dialogue: 1,0:00:35.45,0:00:36.19,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}친한 친구
+Dialogue: 0,0:00:36.19,0:00:36.75,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}매일 아침
+Dialogue: 1,0:00:36.19,0:00:36.75,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}매일 아침
+Dialogue: 0,0:00:36.75,0:00:37.71,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}같이 학교 가고
+Dialogue: 1,0:00:36.75,0:00:37.71,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}같이 학교 가고
+Dialogue: 0,0:00:37.71,0:00:38.25,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}매일 같이
+Dialogue: 1,0:00:37.71,0:00:38.25,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}매일 같이
+Dialogue: 0,0:00:38.25,0:00:39.07,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}급식 먹고
+Dialogue: 1,0:00:38.25,0:00:39.07,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}급식 먹고
+Dialogue: 0,0:00:39.07,0:00:39.59,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}매일 같이
+Dialogue: 1,0:00:39.07,0:00:39.59,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}매일 같이
+Dialogue: 0,0:00:39.59,0:00:40.35,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}집에 오는데
+Dialogue: 1,0:00:39.59,0:00:40.35,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}집에 오는데
+Dialogue: 0,0:00:40.35,0:00:41.25,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}세아 머리 위만
+Dialogue: 1,0:00:40.35,0:00:41.25,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}세아 머리 위만
+Dialogue: 0,0:00:41.25,0:00:41.51,Shadow,,0,0,0,,{\pos(548,1408)\blur4\fs138\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)}텅
+Dialogue: 1,0:00:41.25,0:00:41.51,Word,,0,0,0,,{\pos(540,1400)\fs138\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)\c&H002E2EFF&}텅
+Dialogue: 0,0:00:41.51,0:00:42.25,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}비어 있었어
+Dialogue: 1,0:00:41.51,0:00:42.25,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}비어 있었어
+Dialogue: 0,0:00:42.25,0:00:42.77,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}그러고 보니
+Dialogue: 1,0:00:42.25,0:00:42.77,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}그러고 보니
+Dialogue: 0,0:00:42.77,0:00:43.35,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}그 무렵
+Dialogue: 1,0:00:42.77,0:00:43.35,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}그 무렵
+Dialogue: 0,0:00:43.35,0:00:44.13,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}아침 하늘이
+Dialogue: 1,0:00:43.35,0:00:44.13,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}아침 하늘이
+Dialogue: 0,0:00:44.13,0:00:44.51,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}유난히
+Dialogue: 1,0:00:44.13,0:00:44.51,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}유난히
+Dialogue: 0,0:00:44.51,0:00:45.11,Shadow,,0,0,0,,{\pos(548,1408)\blur4\fs138\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)}붉었어
+Dialogue: 1,0:00:44.51,0:00:45.11,Word,,0,0,0,,{\pos(540,1400)\fs138\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)\c&H002E2EFF&}붉었어
+Dialogue: 0,0:00:45.11,0:00:45.77,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}처음엔 그냥
+Dialogue: 1,0:00:45.11,0:00:45.77,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}처음엔 그냥
+Dialogue: 0,0:00:45.77,0:00:46.41,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}늦게 뜨는 줄
+Dialogue: 1,0:00:45.77,0:00:46.41,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}늦게 뜨는 줄
+Dialogue: 0,0:00:46.41,0:00:46.84,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}알았어
+Dialogue: 1,0:00:46.41,0:00:46.84,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}알았어
+Dialogue: 0,0:00:46.84,0:00:47.77,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)\fs112}빨리 뜨게 하려고
+Dialogue: 1,0:00:46.84,0:00:47.77,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)\fs112}빨리 뜨게 하려고
+Dialogue: 0,0:00:47.77,0:00:48.84,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}칭찬도 해 봤어
+Dialogue: 1,0:00:47.77,0:00:48.84,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}칭찬도 해 봤어
+Dialogue: 0,0:00:48.84,0:00:49.21,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}너 오늘
+Dialogue: 1,0:00:48.84,0:00:49.21,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}너 오늘
+Dialogue: 0,0:00:49.21,0:00:50.02,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}머리 예쁘다
+Dialogue: 1,0:00:49.21,0:00:50.02,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}머리 예쁘다
+Dialogue: 0,0:00:50.02,0:00:50.46,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}뭐래
+Dialogue: 1,0:00:50.02,0:00:50.46,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}뭐래
+Dialogue: 0,0:00:50.63,0:00:51.05,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}선물도
+Dialogue: 1,0:00:50.63,0:00:51.05,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}선물도
+Dialogue: 0,0:00:51.05,0:00:51.66,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}줘 봤어
+Dialogue: 1,0:00:51.05,0:00:51.66,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}줘 봤어
+Dialogue: 0,0:00:51.66,0:00:52.55,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}오 땡큐
+Dialogue: 1,0:00:51.66,0:00:52.55,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}오 땡큐
+Dialogue: 0,0:00:52.55,0:00:53.50,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}그래도 하트는
+Dialogue: 1,0:00:52.55,0:00:53.50,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}그래도 하트는
+Dialogue: 0,0:00:53.50,0:00:54.12,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}안 떴어
+Dialogue: 1,0:00:53.50,0:00:54.12,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}안 떴어
+Dialogue: 0,0:00:54.12,0:00:54.70,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}다른 애들은
+Dialogue: 1,0:00:54.12,0:00:54.70,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}다른 애들은
+Dialogue: 0,0:00:54.70,0:00:55.44,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}다 뜨는데
+Dialogue: 1,0:00:54.70,0:00:55.44,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}다 뜨는데
+Dialogue: 0,0:00:55.56,0:00:56.02,Shadow,,0,0,0,,{\pos(548,1408)\blur4\fs138\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)}왜 너만
+Dialogue: 1,0:00:55.56,0:00:56.02,Word,,0,0,0,,{\pos(540,1400)\fs138\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)\c&H002E2EFF&}왜 너만
+Dialogue: 0,0:00:56.02,0:00:56.48,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}안 떠
+Dialogue: 1,0:00:56.02,0:00:56.48,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}안 떠
+Dialogue: 0,0:00:56.48,0:00:57.14,Shadow,,0,0,0,,{\pos(548,1408)\blur4\fs138\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)}서운했어
+Dialogue: 1,0:00:56.48,0:00:57.14,Word,,0,0,0,,{\pos(540,1400)\fs138\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)\c&H002E2EFF&}서운했어
+Dialogue: 0,0:00:57.14,0:00:57.80,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}그래서 세아를
+Dialogue: 1,0:00:57.14,0:00:57.80,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}그래서 세아를
+Dialogue: 0,0:00:57.80,0:00:58.82,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)\fs118}피하기 시작했어
+Dialogue: 1,0:00:57.80,0:00:58.82,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)\fs118}피하기 시작했어
+Dialogue: 0,0:00:58.82,0:00:59.20,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}아침엔
+Dialogue: 1,0:00:58.82,0:00:59.20,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}아침엔
+Dialogue: 0,0:00:59.20,0:01:00.12,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}먼저 가 버리고
+Dialogue: 1,0:00:59.20,0:01:00.12,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}먼저 가 버리고
+Dialogue: 0,0:01:00.12,0:01:00.56,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}급식은
+Dialogue: 1,0:01:00.12,0:01:00.56,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}급식은
+Dialogue: 0,0:01:00.56,0:01:01.70,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)\fs99}다른 애들이랑 먹고
+Dialogue: 1,0:01:00.56,0:01:01.70,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)\fs99}다른 애들이랑 먹고
+Dialogue: 0,0:01:01.70,0:01:02.06,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}집에도
+Dialogue: 1,0:01:01.70,0:01:02.06,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}집에도
+Dialogue: 0,0:01:02.06,0:01:02.76,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}혼자 왔어
+Dialogue: 1,0:01:02.06,0:01:02.76,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}혼자 왔어
+Dialogue: 0,0:01:02.76,0:01:03.22,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}하루야
+Dialogue: 1,0:01:02.76,0:01:03.22,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}하루야
+Dialogue: 0,0:01:03.34,0:01:04.10,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}요즘 왜 그래
+Dialogue: 1,0:01:03.34,0:01:04.10,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}요즘 왜 그래
+Dialogue: 0,0:01:04.10,0:01:04.76,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}그냥
+Dialogue: 1,0:01:04.10,0:01:04.76,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}그냥
+Dialogue: 0,0:01:04.76,0:01:05.40,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}너랑 다니기
+Dialogue: 1,0:01:04.76,0:01:05.40,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}너랑 다니기
+Dialogue: 0,0:01:05.40,0:01:05.90,Shadow,,0,0,0,,{\pos(548,1408)\blur4\fs138\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)}싫어서
+Dialogue: 1,0:01:05.40,0:01:05.90,Word,,0,0,0,,{\pos(540,1400)\fs138\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)\c&H002E2EFF&}싫어서
+Dialogue: 0,0:01:05.90,0:01:06.26,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}그 말을
+Dialogue: 1,0:01:05.90,0:01:06.26,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}그 말을
+Dialogue: 0,0:01:06.26,0:01:07.08,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}하는 순간
+Dialogue: 1,0:01:06.26,0:01:07.08,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}하는 순간
+Dialogue: 0,0:01:07.08,0:01:07.72,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}세아 얼굴이
+Dialogue: 1,0:01:07.08,0:01:07.72,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}세아 얼굴이
+Dialogue: 0,0:01:07.72,0:01:08.28,Shadow,,0,0,0,,{\pos(548,1408)\blur4\fs138\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)}굳었어
+Dialogue: 1,0:01:07.72,0:01:08.28,Word,,0,0,0,,{\pos(540,1400)\fs138\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)\c&H002E2EFF&}굳었어
+Dialogue: 0,0:01:08.28,0:01:08.66,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}그런데
+Dialogue: 1,0:01:08.28,0:01:08.66,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}그런데
+Dialogue: 0,0:01:08.66,0:01:09.16,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}이상한 일이
+Dialogue: 1,0:01:08.66,0:01:09.16,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}이상한 일이
+Dialogue: 0,0:01:09.16,0:01:09.68,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}생겼어
+Dialogue: 1,0:01:09.16,0:01:09.68,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}생겼어
+Dialogue: 0,0:01:09.68,0:01:10.22,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}지켜보던
+Dialogue: 1,0:01:09.68,0:01:10.22,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}지켜보던
+Dialogue: 0,0:01:10.22,0:01:11.02,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}유나의 하트에
+Dialogue: 1,0:01:10.22,0:01:11.02,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}유나의 하트에
+Dialogue: 0,0:01:11.02,0:01:11.36,Shadow,,0,0,0,,{\pos(548,1408)\blur4\fs138\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)}쩍
+Dialogue: 1,0:01:11.02,0:01:11.36,Word,,0,0,0,,{\pos(540,1400)\fs138\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)\c&H002E2EFF&}쩍
+Dialogue: 0,0:01:11.36,0:01:12.12,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}금이 갔어
+Dialogue: 1,0:01:11.36,0:01:12.12,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}금이 갔어
+Dialogue: 0,0:01:12.12,0:01:12.52,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}민지의
+Dialogue: 1,0:01:12.12,0:01:12.52,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}민지의
+Dialogue: 0,0:01:12.52,0:01:13.00,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}하트도
+Dialogue: 1,0:01:12.52,0:01:13.00,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}하트도
+Dialogue: 0,0:01:13.00,0:01:13.50,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}다른 애들
+Dialogue: 1,0:01:13.00,0:01:13.50,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}다른 애들
+Dialogue: 0,0:01:13.50,0:01:13.98,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}하트도
+Dialogue: 1,0:01:13.50,0:01:13.98,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}하트도
+Dialogue: 0,0:01:13.98,0:01:14.36,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}하나씩
+Dialogue: 1,0:01:13.98,0:01:14.36,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}하나씩
+Dialogue: 0,0:01:14.36,0:01:14.74,Shadow,,0,0,0,,{\pos(548,1408)\blur4\fs138\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)}깨지기
+Dialogue: 1,0:01:14.36,0:01:14.74,Word,,0,0,0,,{\pos(540,1400)\fs138\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)\c&H002E2EFF&}깨지기
+Dialogue: 0,0:01:14.74,0:01:15.34,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}시작했어
+Dialogue: 1,0:01:14.74,0:01:15.34,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}시작했어
+Dialogue: 0,0:01:15.34,0:01:15.66,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}다들
+Dialogue: 1,0:01:15.34,0:01:15.66,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}다들
+Dialogue: 0,0:01:15.66,0:01:16.68,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)\fs112}보고 있었던 거야
+Dialogue: 1,0:01:15.66,0:01:16.68,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)\fs112}보고 있었던 거야
+Dialogue: 0,0:01:16.68,0:01:17.22,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}내가 제일
+Dialogue: 1,0:01:16.68,0:01:17.22,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}내가 제일
+Dialogue: 0,0:01:17.22,0:01:18.32,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}친한 친구한테
+Dialogue: 1,0:01:17.22,0:01:18.32,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}친한 친구한테
+Dialogue: 0,0:01:18.32,0:01:18.78,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}못되게
+Dialogue: 1,0:01:18.32,0:01:18.78,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}못되게
+Dialogue: 0,0:01:18.78,0:01:19.30,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}구는 걸
+Dialogue: 1,0:01:18.78,0:01:19.30,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}구는 걸
+Dialogue: 0,0:01:19.30,0:01:20.26,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}그렇게 하트가
+Dialogue: 1,0:01:19.30,0:01:20.26,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}그렇게 하트가
+Dialogue: 0,0:01:20.26,0:01:20.64,Shadow,,0,0,0,,{\pos(548,1408)\blur4\fs138\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)}하나도
+Dialogue: 1,0:01:20.26,0:01:20.64,Word,,0,0,0,,{\pos(540,1400)\fs138\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)\c&H002E2EFF&}하나도
+Dialogue: 0,0:01:20.64,0:01:21.30,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}안 남았어
+Dialogue: 1,0:01:20.64,0:01:21.30,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}안 남았어
+Dialogue: 0,0:01:21.30,0:01:22.02,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}며칠 뒤
+Dialogue: 1,0:01:21.30,0:01:22.02,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}며칠 뒤
+Dialogue: 0,0:01:22.02,0:01:22.28,Shadow,,0,0,0,,{\pos(548,1408)\blur4\fs138\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)}비가
+Dialogue: 1,0:01:22.02,0:01:22.28,Word,,0,0,0,,{\pos(540,1400)\fs138\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)\c&H0000E1FF&}비가
+Dialogue: 0,0:01:22.28,0:01:23.04,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}쏟아졌어
+Dialogue: 1,0:01:22.28,0:01:23.04,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}쏟아졌어
+Dialogue: 0,0:01:23.04,0:01:23.40,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}우산이
+Dialogue: 1,0:01:23.04,0:01:23.40,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}우산이
+Dialogue: 0,0:01:23.40,0:01:24.02,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}없었어
+Dialogue: 1,0:01:23.40,0:01:24.02,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}없었어
+Dialogue: 0,0:01:24.02,0:01:24.76,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}다들 친구랑
+Dialogue: 1,0:01:24.02,0:01:24.76,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}다들 친구랑
+Dialogue: 0,0:01:24.76,0:01:25.32,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}우산을 쓰고
+Dialogue: 1,0:01:24.76,0:01:25.32,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}우산을 쓰고
+Dialogue: 0,0:01:25.32,0:01:25.86,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}가는데
+Dialogue: 1,0:01:25.32,0:01:25.86,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}가는데
+Dialogue: 0,0:01:25.98,0:01:26.60,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}나만 혼자
+Dialogue: 1,0:01:25.98,0:01:26.60,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}나만 혼자
+Dialogue: 0,0:01:26.60,0:01:27.26,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}서 있었어
+Dialogue: 1,0:01:26.60,0:01:27.26,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}서 있었어
+Dialogue: 0,0:01:27.26,0:01:27.72,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}그때
+Dialogue: 1,0:01:27.26,0:01:27.72,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}그때
+Dialogue: 0,0:01:27.90,0:01:28.58,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}머리 위로
+Dialogue: 1,0:01:27.90,0:01:28.58,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}머리 위로
+Dialogue: 0,0:01:28.58,0:01:29.10,Shadow,,0,0,0,,{\pos(548,1408)\blur4\fs138\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)}우산 하나가
+Dialogue: 1,0:01:28.58,0:01:29.10,Word,,0,0,0,,{\pos(540,1400)\fs138\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)\c&H0000E1FF&}우산 하나가
+Dialogue: 0,0:01:29.10,0:01:29.82,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}씌워졌어
+Dialogue: 1,0:01:29.10,0:01:29.82,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}씌워졌어
+Dialogue: 0,0:01:29.82,0:01:30.50,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}세아였어
+Dialogue: 1,0:01:29.82,0:01:30.50,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}세아였어
+Dialogue: 0,0:01:30.50,0:01:30.80,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}너 또
+Dialogue: 1,0:01:30.50,0:01:30.80,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}너 또
+Dialogue: 0,0:01:30.80,0:01:31.06,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}우산
+Dialogue: 1,0:01:30.80,0:01:31.06,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}우산
+Dialogue: 0,0:01:31.06,0:01:31.78,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}안 챙겼지
+Dialogue: 1,0:01:31.06,0:01:31.78,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}안 챙겼지
+Dialogue: 0,0:01:31.78,0:01:32.56,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}생각해 보니
+Dialogue: 1,0:01:31.78,0:01:32.56,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}생각해 보니
+Dialogue: 0,0:01:32.56,0:01:33.44,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}비 오는 날마다
+Dialogue: 1,0:01:32.56,0:01:33.44,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}비 오는 날마다
+Dialogue: 0,0:01:33.44,0:01:34.40,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)\fs112}세아 한쪽 어깨는
+Dialogue: 1,0:01:33.44,0:01:34.40,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)\fs112}세아 한쪽 어깨는
+Dialogue: 0,0:01:34.40,0:01:34.60,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}늘
+Dialogue: 1,0:01:34.40,0:01:34.60,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}늘
+Dialogue: 0,0:01:34.60,0:01:35.40,Shadow,,0,0,0,,{\pos(548,1408)\blur4\fs138\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)}젖어 있었어
+Dialogue: 1,0:01:34.60,0:01:35.40,Word,,0,0,0,,{\pos(540,1400)\fs138\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)\c&H0000E1FF&}젖어 있었어
+Dialogue: 0,0:01:35.40,0:01:35.76,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}우산을
+Dialogue: 1,0:01:35.40,0:01:35.76,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}우산을
+Dialogue: 0,0:01:35.76,0:01:36.22,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}내 쪽으로
+Dialogue: 1,0:01:35.76,0:01:36.22,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}내 쪽으로
+Dialogue: 0,0:01:36.22,0:01:36.86,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}기울여서
+Dialogue: 1,0:01:36.22,0:01:36.86,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}기울여서
+Dialogue: 0,0:01:36.86,0:01:37.24,Shadow,,0,0,0,,{\pos(548,1408)\blur4\fs138\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)}미안해
+Dialogue: 1,0:01:36.86,0:01:37.24,Word,,0,0,0,,{\pos(540,1400)\fs138\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)\c&H0000E1FF&}미안해
+Dialogue: 0,0:01:37.24,0:01:37.72,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}세아야
+Dialogue: 1,0:01:37.24,0:01:37.72,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}세아야
+Dialogue: 0,0:01:37.72,0:01:38.44,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}그 말을 하고
+Dialogue: 1,0:01:37.72,0:01:38.44,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}그 말을 하고
+Dialogue: 0,0:01:38.44,0:01:39.40,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)\fs118}고개를 들었는데
+Dialogue: 1,0:01:38.44,0:01:39.40,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)\fs118}고개를 들었는데
+Dialogue: 0,0:01:39.40,0:01:40.12,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}빗방울이
+Dialogue: 1,0:01:39.40,0:01:40.12,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}빗방울이
+Dialogue: 0,0:01:40.12,0:01:40.72,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}이상했어
+Dialogue: 1,0:01:40.12,0:01:40.72,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}이상했어
+Dialogue: 0,0:01:40.72,0:01:41.14,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}하늘에서
+Dialogue: 1,0:01:40.72,0:01:41.14,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}하늘에서
+Dialogue: 0,0:01:41.14,0:01:42.00,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}떨어지는 비가
+Dialogue: 1,0:01:41.14,0:01:42.00,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}떨어지는 비가
+Dialogue: 0,0:01:42.00,0:01:42.34,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}전부
+Dialogue: 1,0:01:42.00,0:01:42.34,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}전부
+Dialogue: 0,0:01:42.34,0:01:42.94,Shadow,,0,0,0,,{\pos(548,1408)\blur4\fs138\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)}분홍색으로
+Dialogue: 1,0:01:42.34,0:01:42.94,Word,,0,0,0,,{\pos(540,1400)\fs138\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)\c&H002E2EFF&}분홍색으로
+Dialogue: 0,0:01:42.94,0:01:44.00,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)\fs118}반짝이고 있었어
+Dialogue: 1,0:01:42.94,0:01:44.00,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)\fs118}반짝이고 있었어
+Dialogue: 0,0:01:44.00,0:01:44.60,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}우산 너머로
+Dialogue: 1,0:01:44.00,0:01:44.60,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}우산 너머로
+Dialogue: 0,0:01:44.60,0:01:44.98,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}하늘을
+Dialogue: 1,0:01:44.60,0:01:44.98,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}하늘을
+Dialogue: 0,0:01:44.98,0:01:46.02,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}올려다본 순간
+Dialogue: 1,0:01:44.98,0:01:46.02,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}올려다본 순간
+Dialogue: 0,0:01:46.02,0:01:46.32,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}숨이
+Dialogue: 1,0:01:46.02,0:01:46.32,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}숨이
+Dialogue: 0,0:01:46.32,0:01:46.90,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}멎었어
+Dialogue: 1,0:01:46.32,0:01:46.90,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}멎었어
+Dialogue: 0,0:01:46.90,0:01:47.30,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}하늘을
+Dialogue: 1,0:01:46.90,0:01:47.30,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}하늘을
+Dialogue: 0,0:01:47.30,0:01:48.24,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}다 덮을 만큼
+Dialogue: 1,0:01:47.30,0:01:48.24,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}다 덮을 만큼
+Dialogue: 0,0:01:48.24,0:01:48.68,Shadow,,0,0,0,,{\pos(548,1408)\blur4\fs138\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)}거대한
+Dialogue: 1,0:01:48.24,0:01:48.68,Word,,0,0,0,,{\pos(540,1400)\fs138\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)\c&H0000E1FF&}거대한
+Dialogue: 0,0:01:48.68,0:01:49.55,Shadow,,0,0,0,,{\pos(548,1408)\blur4\fs138\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)}빨간 하트
+Dialogue: 1,0:01:48.68,0:01:49.55,Word,,0,0,0,,{\pos(540,1400)\fs138\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)\c&H002E2EFF&}빨간 하트
+Dialogue: 0,0:01:49.55,0:01:50.34,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}너무 커서
+Dialogue: 1,0:01:49.55,0:01:50.34,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}너무 커서
+Dialogue: 0,0:01:50.34,0:01:50.89,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}너무 높이
+Dialogue: 1,0:01:50.34,0:01:50.89,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}너무 높이
+Dialogue: 0,0:01:50.89,0:01:51.66,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}떠 있어서
+Dialogue: 1,0:01:50.89,0:01:51.66,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}떠 있어서
+Dialogue: 0,0:01:51.66,0:01:52.08,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}한 번도
+Dialogue: 1,0:01:51.66,0:01:52.08,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}한 번도
+Dialogue: 0,0:01:52.08,0:01:52.86,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}못 봤던 거야
+Dialogue: 1,0:01:52.08,0:01:52.86,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}못 봤던 거야
+Dialogue: 0,0:01:52.86,0:01:53.39,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}매일 아침
+Dialogue: 1,0:01:52.86,0:01:53.39,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}매일 아침
+Dialogue: 0,0:01:53.39,0:01:54.27,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}붉던 하늘은
+Dialogue: 1,0:01:53.39,0:01:54.27,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}붉던 하늘은
+Dialogue: 0,0:01:54.27,0:01:54.64,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}세아의
+Dialogue: 1,0:01:54.27,0:01:54.64,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}세아의
+Dialogue: 0,0:01:54.64,0:01:55.29,Shadow,,0,0,0,,{\pos(548,1408)\blur4\fs138\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)}하트였어
+Dialogue: 1,0:01:54.64,0:01:55.29,Word,,0,0,0,,{\pos(540,1400)\fs138\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)\c&H002E2EFF&}하트였어
+Dialogue: 0,0:01:55.29,0:01:55.87,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}바보야
+Dialogue: 1,0:01:55.29,0:01:55.87,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}바보야
+Dialogue: 0,0:01:56.01,0:01:56.69,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}이제 알았냐
+Dialogue: 1,0:01:56.01,0:01:56.69,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}이제 알았냐
+Dialogue: 0,0:01:56.69,0:01:57.21,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}그때
+Dialogue: 1,0:01:56.69,0:01:57.21,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}그때
+Dialogue: 0,0:01:57.21,0:01:57.57,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}세아가
+Dialogue: 1,0:01:57.21,0:01:57.57,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}세아가
+Dialogue: 0,0:01:57.57,0:01:57.95,Shadow,,0,0,0,,{\pos(548,1408)\blur4\fs138\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)}내 손을
+Dialogue: 1,0:01:57.57,0:01:57.95,Word,,0,0,0,,{\pos(540,1400)\fs138\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)\c&H0000E1FF&}내 손을
+Dialogue: 0,0:01:57.95,0:01:58.71,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}꼭 잡았어
+Dialogue: 1,0:01:57.95,0:01:58.71,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}꼭 잡았어
+Dialogue: 0,0:01:58.71,0:01:59.09,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}가자
+Dialogue: 1,0:01:58.71,0:01:59.09,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}가자
+Dialogue: 0,0:01:59.09,0:01:59.57,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}같이
+Dialogue: 1,0:01:59.09,0:01:59.57,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}같이
+Dialogue: 0,0:01:59.57,0:02:00.55,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}집으로 가는 길
+Dialogue: 1,0:01:59.57,0:02:00.55,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}집으로 가는 길
+Dialogue: 0,0:02:00.55,0:02:01.29,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}웅덩이에 비친
+Dialogue: 1,0:02:00.55,0:02:01.29,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}웅덩이에 비친
+Dialogue: 0,0:02:01.29,0:02:01.77,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}내 모습
+Dialogue: 1,0:02:01.29,0:02:01.77,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}내 모습
+Dialogue: 0,0:02:01.77,0:02:02.77,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}내 머리 위에도
+Dialogue: 1,0:02:01.77,0:02:02.77,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}내 머리 위에도
+Dialogue: 0,0:02:02.77,0:02:03.13,Shadow,,0,0,0,,{\pos(548,1408)\blur4\fs138\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)}하트가
+Dialogue: 1,0:02:02.77,0:02:03.13,Word,,0,0,0,,{\pos(540,1400)\fs138\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)\c&H002E2EFF&}하트가
+Dialogue: 0,0:02:03.13,0:02:04.07,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)\fs118}떠오르고 있었어
+Dialogue: 1,0:02:03.13,0:02:04.07,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)\fs118}떠오르고 있었어
+Dialogue: 0,0:02:04.07,0:02:04.71,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}그것도
+Dialogue: 1,0:02:04.07,0:02:04.71,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}그것도
+Dialogue: 0,0:02:04.71,0:02:05.61,Shadow,,0,0,0,,{\pos(548,1408)\blur4\fs138\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)}엄청 크게
+Dialogue: 1,0:02:04.71,0:02:05.61,Word,,0,0,0,,{\pos(540,1400)\fs138\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)\c&H0000E1FF&}엄청 크게

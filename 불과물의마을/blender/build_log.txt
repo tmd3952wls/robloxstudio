@@ -1,0 +1,41 @@
+C:\Users\tmd39\Desktop\haru_short\불과물의마을\blender\build.py:191: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m.use_nodes = True
+ZFIX 319 [('FireHouses.Door.039', 'FireHouses.Wall.038', 'z', -1), ('FireHouses.Door.037', 'FireHouses.Wall.036', 'z', -1), ('FireHouses.Door.041', 'FireHouses.Wall.040', 'z', -1), ('FireHouses.Door.051', 'FireHouses.Wall.050', 'z', -1), ('FireHouses.Door.045', 'FireHouses.Wall.044', 'z', -1), ('FireHouses.Door.025', 'FireHouses.Wall.024', 'z', -1), ('FireHouses.Door.047', 'FireHouses.Wall.046', 'z', -1), ('FireHouses.Door.029', 'FireHouses.Wall.028', 'z', -1), ('FireHouses.Door.033', 'FireHouses.Wall.032', 'z', -1), ('FireHouses.Door.043', 'FireHouses.Wall.042', 'z', -1), ('FireHouses.Door.031', 'FireHouses.Wall.030', 'z', -1), ('FireHouses.Door.027', 'FireHouses.Wall.026', 'z', -1), ('FireHouses.Door.049', 'FireHouses.Wall.048', 'z', -1), ('FireHouses.Door.035', 'FireHouses.Wall.034', 'z', -1), ('FireHouses.Door.048', 'FireHouses.Wall.047', 'z', -1), ('FireHouses.Door.030', 'FireHouses.Wall.029', 'z', -1), ('FireHouses.Door.038', 'FireHouses.Wall.037', 'z', -1), ('FireHouses.Door.042', 'FireHouses.Wall.041', 'z', -1), ('FireHouses.Door.034', 'FireHouses.Wall.033', 'z', -1), ('FireHouses.Door.036', 'FireHouses.Wall.035', 'z', -1), ('FireHouses.Door.044', 'FireHouses.Wall.043', 'z', -1), ('FireHouses.Door.040', 'FireHouses.Wall.039', 'z', -1), ('FireHouses.Door.050', 'FireHouses.Wall.049', 'z', -1), ('FireHouses.Door.024', 'FireHouses.Wall.023', 'z', -1), ('FireHouses.Door.046', 'FireHouses.Wall.045', 'z', -1), ('FireHouses.Door.032', 'FireHouses.Wall.031', 'z', -1), ('FireHouses.Door.028', 'FireHouses.Wall.027', 'z', -1), ('FireHouses.Door.026', 'FireHouses.Wall.025', 'z', -1), ('FireLamps.Post.002', 'FireHouses.Wall.005', 'z', -1), ('FireHouses.Door.005', 'FireHouses.Wall.005', 'z', -1), ('FireLamps.Post.014', 'FireHouses.Wall.014', 'z', -1), ('FireHouses.Door.015', 'FireHouses.Wall.014', 'z', -1), ('Lava.LavaChannel', 'FireHouses.Wall.009', 'z', -1), ('FireHouses.Door.009', 'FireHouses.Wall.009', 'z', -1), ('Lava.LavaChannel', 'FireHouses.Wall.022', 'z', -1), ('FireHouses.Door.023', 'FireHouses.Wall.022', 'z', -1), ('FireHouses.Door.011', 'FireHouses.Wall.010', 'z', -1), ('FireHouses.Door.001', 'FireHouses.Wall.001', 'z', -1), ('FireLamps.Post.010', 'FireStreet.Plaza', 'z', -1), ('Lava.LavaChannel', 'FireStreet.Plaza', 'z', -1)]
+C:\Users\tmd39\Desktop\haru_short\불과물의마을\blender\build.py:1082: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  world.use_nodes = True
+C:\Users\tmd39\Desktop\haru_short\불과물의마을\blender\build.py:1395: DeprecationWarning: 'Scene.compositing_node_group' is expected to be removed in Blender 6.0
+  scene.compositing_node_group = ng
+LIGHT TAGS {'FireStreet': 1, 'WaterHouses': 54, 'FireLamps': 22, 'WaterStreet': 1, 'FireHouses': 52, 'Hills': 1}
+cast Haru Haru haru 38
+cast F1 TownA fire 15
+cast F2 TownC fire 18
+cast F3 TownD fire 18
+cast F4 Rich fire 19
+cast F5 TownE fire 15
+cast F6 TownB fire 16
+cast F7 Umbrella fire 17
+cast F8 Flower fire 16
+cast Smith Baker fire 20
+cast Dad TownA fire 15
+cast FireKid1 TownF fire 15
+cast FireKid2 TownF fire 15
+cast FireKid3 TownF fire 15
+cast W1 TownB water 16
+cast W2 Flower water 16
+cast W3 TownD water 18
+cast W4 Umbrella water 17
+cast W5 Grandma water 23
+cast W6 TownC water 18
+cast W7 TownA water 15
+cast W8 Soup water 19
+cast Boatman TownE water 15
+cast Mom Soup water 19
+cast WaterKid1 TownF water 15
+cast WaterKid2 TownF water 15
+cast WaterKid3 TownF water 15
+HS inputs ['Image', 'Hue', 'Saturation', 'Value', 'Factor']
+Info: Saved as "town.blend"
+SAVED C:\Users\tmd39\Desktop\haru_short\불과물의마을\blender\town.blend objects 3219 frames 3811
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit

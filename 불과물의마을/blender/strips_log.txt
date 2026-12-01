@@ -1,0 +1,64 @@
+00:01.188  blend            | Read blend: "C:\Users\tmd39\Desktop\haru_short\불과물의마을\blender\town.blend"
+00:03.391  render           | Saved: 'C:\Users\tmd39\Desktop\haru_short\불과물의마을\blender\stills\strips_src\s01_L01_a.png'
+STILL 1 2 1.7
+00:04.281  render           | Saved: 'C:\Users\tmd39\Desktop\haru_short\불과물의마을\blender\stills\strips_src\s01_L01_b.png'
+STILL 1 12 0.7
+00:05.219  render           | Saved: 'C:\Users\tmd39\Desktop\haru_short\불과물의마을\blender\stills\strips_src\s01_L01_c.png'
+STILL 1 22 0.8
+00:06.297  render           | Saved: 'C:\Users\tmd39\Desktop\haru_short\불과물의마을\blender\stills\strips_src\s07_L07_a.png'
+STILL 7 194 0.9
+00:07.516  render           | Saved: 'C:\Users\tmd39\Desktop\haru_short\불과물의마을\blender\stills\strips_src\s07_L07_b.png'
+STILL 7 208 1.0
+00:08.735  render           | Saved: 'C:\Users\tmd39\Desktop\haru_short\불과물의마을\blender\stills\strips_src\s07_L07_c.png'
+STILL 7 222 1.0
+00:09.672  render           | Saved: 'C:\Users\tmd39\Desktop\haru_short\불과물의마을\blender\stills\strips_src\s10_L10_a.png'
+STILL 10 300 0.7
+00:10.500  render           | Saved: 'C:\Users\tmd39\Desktop\haru_short\불과물의마을\blender\stills\strips_src\s10_L10_b.png'
+STILL 10 325 0.7
+00:11.297  render           | Saved: 'C:\Users\tmd39\Desktop\haru_short\불과물의마을\blender\stills\strips_src\s10_L10_c.png'
+STILL 10 350 0.6
+00:12.235  render           | Saved: 'C:\Users\tmd39\Desktop\haru_short\불과물의마을\blender\stills\strips_src\s15_L15_a.png'
+STILL 15 526 0.8
+00:13.266  render           | Saved: 'C:\Users\tmd39\Desktop\haru_short\불과물의마을\blender\stills\strips_src\s15_L15_b.png'
+STILL 15 542 0.8
+00:14.219  render           | Saved: 'C:\Users\tmd39\Desktop\haru_short\불과물의마을\blender\stills\strips_src\s15_L15_c.png'
+STILL 15 558 0.8
+00:15.156  render           | Saved: 'C:\Users\tmd39\Desktop\haru_short\불과물의마을\blender\stills\strips_src\s20_L20_a.png'
+STILL 20 686 0.8
+00:16.047  render           | Saved: 'C:\Users\tmd39\Desktop\haru_short\불과물의마을\blender\stills\strips_src\s20_L20_b.png'
+STILL 20 699 0.7
+00:16.953  render           | Saved: 'C:\Users\tmd39\Desktop\haru_short\불과물의마을\blender\stills\strips_src\s20_L20_c.png'
+STILL 20 712 0.7
+00:18.016  render           | Saved: 'C:\Users\tmd39\Desktop\haru_short\불과물의마을\blender\stills\strips_src\s38_L38_a.png'
+STILL 38 1453 0.9
+00:19.125  render           | Saved: 'C:\Users\tmd39\Desktop\haru_short\불과물의마을\blender\stills\strips_src\s38_L38_b.png'
+STILL 38 1473 0.8
+00:20.188  render           | Saved: 'C:\Users\tmd39\Desktop\haru_short\불과물의마을\blender\stills\strips_src\s38_L38_c.png'
+STILL 38 1492 0.8
+00:21.110  render           | Saved: 'C:\Users\tmd39\Desktop\haru_short\불과물의마을\blender\stills\strips_src\s42_L42_a.png'
+STILL 42 1587 0.7
+00:21.844  render           | Saved: 'C:\Users\tmd39\Desktop\haru_short\불과물의마을\blender\stills\strips_src\s42_L42_b.png'
+STILL 42 1609 0.6
+00:22.563  render           | Saved: 'C:\Users\tmd39\Desktop\haru_short\불과물의마을\blender\stills\strips_src\s42_L42_c.png'
+STILL 42 1630 0.6
+00:23.375  render           | Saved: 'C:\Users\tmd39\Desktop\haru_short\불과물의마을\blender\stills\strips_src\s52_L52_a.png'
+STILL 52 1979 0.6
+00:24.235  render           | Saved: 'C:\Users\tmd39\Desktop\haru_short\불과물의마을\blender\stills\strips_src\s52_L52_b.png'
+STILL 52 2003 0.7
+00:25.063  render           | Saved: 'C:\Users\tmd39\Desktop\haru_short\불과물의마을\blender\stills\strips_src\s52_L52_c.png'
+STILL 52 2027 0.6
+00:25.985  render           | Saved: 'C:\Users\tmd39\Desktop\haru_short\불과물의마을\blender\stills\strips_src\s71_L70_a.png'
+STILL 71 2745 0.7
+00:26.875  render           | Saved: 'C:\Users\tmd39\Desktop\haru_short\불과물의마을\blender\stills\strips_src\s71_L70_b.png'
+STILL 71 2769 0.7
+00:27.750  render           | Saved: 'C:\Users\tmd39\Desktop\haru_short\불과물의마을\blender\stills\strips_src\s71_L70_c.png'
+STILL 71 2793 0.7
+00:28.672  render           | Saved: 'C:\Users\tmd39\Desktop\haru_short\불과물의마을\blender\stills\strips_src\s93_L92_a.png'
+STILL 93 3698 0.7
+00:29.578  render           | Saved: 'C:\Users\tmd39\Desktop\haru_short\불과물의마을\blender\stills\strips_src\s93_L92_b.png'
+STILL 93 3720 0.7
+00:30.500  render           | Saved: 'C:\Users\tmd39\Desktop\haru_short\불과물의마을\blender\stills\strips_src\s93_L92_c.png'
+STILL 93 3741 0.7
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit

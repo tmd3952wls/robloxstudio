@@ -1,0 +1,347 @@
+[
+ {
+  "sound": "whoosh_big/gust",
+  "time": 0.0,
+  "db": -15
+ },
+ {
+  "sound": "swish/bright",
+  "time": 0.519,
+  "db": -18
+ },
+ {
+  "sound": "pro_shimmer/m1",
+  "time": 1.113,
+  "db": -17
+ },
+ {
+  "sound": "cut_hit/air",
+  "time": 1.189,
+  "db": -17
+ },
+ {
+  "sound": "ui_pop/wide",
+  "time": 3.989,
+  "db": -13
+ },
+ {
+  "sound": "mallet/celesta",
+  "time": 3.988,
+  "db": -19
+ },
+ {
+  "sound": "ui_pop/boop",
+  "time": 5.29,
+  "db": -14
+ },
+ {
+  "sound": "ui_pop/boop",
+  "time": 7.413,
+  "db": -14
+ },
+ {
+  "sound": "ui_pop/soft",
+  "time": 8.076,
+  "db": -15
+ },
+ {
+  "sound": "ui_pop/boop",
+  "time": 8.5,
+  "db": -15
+ },
+ {
+  "sound": "ui_pop/wide",
+  "time": 8.934,
+  "db": -15
+ },
+ {
+  "sound": "pro_shimmer/m2",
+  "time": 9.195,
+  "db": -16
+ },
+ {
+  "sound": "whoosh_big/swell",
+  "time": 9.243,
+  "db": -20
+ },
+ {
+  "sound": "mallet/glock",
+  "time": 10.774,
+  "db": -19
+ },
+ {
+  "sound": "ui_pop/soft",
+  "time": 12.36,
+  "db": -15
+ },
+ {
+  "sound": "riser/air",
+  "time": 13.558,
+  "db": -21
+ },
+ {
+  "sound": "reverse_swell/ring",
+  "time": 14.764,
+  "db": -19
+ },
+ {
+  "sound": "tap/glass",
+  "time": 16.624,
+  "db": -14
+ },
+ {
+  "sound": "cut_hit/air",
+  "time": 18.423,
+  "db": -15
+ },
+ {
+  "sound": "knock/snap",
+  "time": 18.444,
+  "db": -16
+ },
+ {
+  "sound": "pro_shimmer/m0",
+  "time": 20.379,
+  "db": -18
+ },
+ {
+  "sound": "ui_pop/soft",
+  "time": 23.576,
+  "db": -16
+ },
+ {
+  "sound": "ui_pop/boop",
+  "time": 23.979,
+  "db": -16
+ },
+ {
+  "sound": "ui_pop/soft",
+  "time": 24.38,
+  "db": -16
+ },
+ {
+  "sound": "ui_pop/boop",
+  "time": 24.783,
+  "db": -16
+ },
+ {
+  "sound": "ui_pop/boop",
+  "time": 25.244,
+  "db": -15
+ },
+ {
+  "sound": "ui_pop/wide",
+  "time": 25.511,
+  "db": -15
+ },
+ {
+  "sound": "mallet/up4",
+  "time": 26.724,
+  "db": -17
+ },
+ {
+  "sound": "knock/wood",
+  "time": 30.22,
+  "db": -16
+ },
+ {
+  "sound": "hover_tick/mid",
+  "time": 37.325,
+  "db": -16
+ },
+ {
+  "sound": "notify/m0",
+  "time": 37.347,
+  "db": -20
+ },
+ {
+  "sound": "swish/soft",
+  "time": 39.849,
+  "db": -21
+ },
+ {
+  "sound": "tap/soft",
+  "time": 46.146,
+  "db": -17
+ },
+ {
+  "sound": "knock/snap",
+  "time": 46.88,
+  "db": -19
+ },
+ {
+  "sound": "reverse_swell/dark",
+  "time": 46.892,
+  "db": -19
+ },
+ {
+  "sound": "whoosh_fast/heavy",
+  "time": 50.021,
+  "db": -17
+ },
+ {
+  "sound": "downlifter/air_fall",
+  "time": 51.691,
+  "db": -19
+ },
+ {
+  "sound": "swipe/cloth",
+  "time": 57.148,
+  "db": -16
+ },
+ {
+  "sound": "cut_hit/sub",
+  "time": 58.973,
+  "db": -15
+ },
+ {
+  "sound": "reverse_swell/breath",
+  "time": 60.351,
+  "db": -18
+ },
+ {
+  "sound": "tap/glass",
+  "time": 66.052,
+  "db": -12
+ },
+ {
+  "sound": "tap/glass",
+  "time": 66.861,
+  "db": -13
+ },
+ {
+  "sound": "tap/glass",
+  "time": 67.661,
+  "db": -16
+ },
+ {
+  "sound": "tap/glass",
+  "time": 67.94,
+  "db": -16
+ },
+ {
+  "sound": "tap/glass",
+  "time": 68.219,
+  "db": -16
+ },
+ {
+  "sound": "cut_hit/air",
+  "time": 68.859,
+  "db": -14
+ },
+ {
+  "sound": "knock/snap",
+  "time": 68.881,
+  "db": -15
+ },
+ {
+  "sound": "knock/snap",
+  "time": 69.32,
+  "db": -16
+ },
+ {
+  "sound": "knock/snap",
+  "time": 69.632,
+  "db": -17
+ },
+ {
+  "sound": "downlifter/sub_sink",
+  "time": 74.384,
+  "db": -18
+ },
+ {
+  "sound": "cut_hit/sub",
+  "time": 76.377,
+  "db": -14
+ },
+ {
+  "sound": "swish/soft",
+  "time": 82.275,
+  "db": -18
+ },
+ {
+  "sound": "tap/soft",
+  "time": 82.968,
+  "db": -19
+ },
+ {
+  "sound": "reverse_swell/ring",
+  "time": 85.754,
+  "db": -20
+ },
+ {
+  "sound": "pro_shimmer/m3",
+  "time": 93.199,
+  "db": -15
+ },
+ {
+  "sound": "shimmer/m4",
+  "time": 96.03,
+  "db": -17
+ },
+ {
+  "sound": "riser/rush",
+  "time": 97.892,
+  "db": -17
+ },
+ {
+  "sound": "whoosh_big/swell",
+  "time": 100.312,
+  "db": -18
+ },
+ {
+  "sound": "impact/swell",
+  "time": 101.536,
+  "db": -14
+ },
+ {
+  "sound": "logo_sting/reverse_bloom",
+  "time": 101.739,
+  "db": -18
+ },
+ {
+  "sound": "whoosh_big/jet",
+  "time": 102.856,
+  "db": -19
+ },
+ {
+  "sound": "whoosh_fast/heavy",
+  "time": 105.784,
+  "db": -17
+ },
+ {
+  "sound": "mallet/celesta",
+  "time": 108.069,
+  "db": -17
+ },
+ {
+  "sound": "tap/soft",
+  "time": 110.95,
+  "db": -18
+ },
+ {
+  "sound": "pro_shimmer/m1",
+  "time": 110.921,
+  "db": -19
+ },
+ {
+  "sound": "ui_pop/wide",
+  "time": 116.627,
+  "db": -13
+ },
+ {
+  "sound": "mallet/up4",
+  "time": 116.661,
+  "db": -16
+ },
+ {
+  "sound": "logo_sting/soft_bloom",
+  "time": 117.466,
+  "db": -15
+ },
+ {
+  "sound": "whoosh_big/swell",
+  "time": 117.476,
+  "db": -19
+ }
+]

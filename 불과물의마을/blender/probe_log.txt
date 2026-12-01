@@ -1,0 +1,48 @@
+00:01.265  blend            | Read blend: "C:\Users\tmd39\Desktop\haru_short\불과물의마을\blender\town.blend"
+shot  1 L 1 move= 275.8 turn= 29.4  OK
+shot  2 L 2 move=  62.3 turn= 27.0  OK
+shot  3 L 3 move=  35.7 turn= 44.1  OK
+shot  4 L 4 move=  36.2 turn=104.8  OK
+shot  5 L 5 move=  70.3 turn=  8.1  OK
+shot  6 L 6 move=   7.8 turn=  0.0  OK
+shot  7 L 7 move=  13.9 turn=  2.8  OK
+shot  8 L 8 move=  14.2 turn= 41.7  OK
+shot  9 L 9 move=  88.9 turn=  9.9  OK
+shot 10 L10 move=  63.7 turn= 45.2  OK
+shot 11 L11 move=   6.7 turn= 16.3  OK
+shot 12 L12 move=  35.3 turn= 35.4  OK
+shot 13 L13 move=  13.9 turn=  1.1  OK
+shot 14 L14 move=  52.6 turn= 25.7  OK
+shot 15 L15 move=  82.1 turn= 43.4  OK
+shot 16 L16 move=   6.8 turn=  0.1  OK
+shot 17 L17 move=   3.6 turn= 14.1  OK
+shot 18 L18 move=  45.4 turn=  6.3  OK
+shot 19 L19 move=  84.8 turn= 30.6  OK
+shot 20 L20 move= 110.7 turn= 11.0  OK
+shot 21 L21 move=  12.3 turn=162.6  OK
+shot 22 L22 move=   7.8 turn= 11.8  OK
+shot 23 L23 move=  24.1 turn= 43.6  OK
+shot 24 L24 move=  48.3 turn= 26.7  OK
+shot 25 L25 move=   5.4 turn= 16.6  OK
+shot 26 L26 move=   7.4 turn= 24.5  OK
+shot 27 L27 move=  25.5 turn= 54.2  OK
+shot 28 L28 move=  14.3 turn= 62.6  OK
+shot 29 L29 move=  65.1 turn= 14.3  OK
+shot 30 L30 move=  45.6 turn=  4.9  OK
+shot 31 L31 move=  42.6 turn=  9.5  OK
+shot 32 L32 move=   4.5 turn=  7.7  OK
+shot 33 L33 move=  66.1 turn= 15.2  OK
+shot 34 L34 move=  21.3 turn= 26.6  OK
+shot 35 L35 move=  59.8 turn=  6.3  OK
+shot 36 L36 move=  53.4 turn= 15.9  OK
+shot 37 L37 move=  31.7 turn= 43.5  OK
+shot 38 L38 move=  35.8 turn= 16.3  OK
+shot 39 L39 move=  33.0 turn= 18.2  OK
+Traceback (most recent call last):
+  File "C:\Users\tmd39\Desktop\haru_short\불과물의마을\blender\probe_cam.py", line 208, in <module>
+    pts.append((name, c, RT.actor_scale(name, s["actors"][name], (f - 1) / 30 - s["start"], s["env"])))
+                                              ~~~~~~~~~~~^^^^^^
+KeyError: 'Boatman'
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit

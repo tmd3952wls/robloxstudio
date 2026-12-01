@@ -1208,5 +1208,227 @@
    "pure skies"
   ],
   "name": "Belfast Sunset (Pure Sky)"
+ },
+ "red_brick_03": {
+  "type": "tex",
+  "category": "",
+  "license": "CC0 (Poly Haven)",
+  "source": "https://polyhaven.com/a/red_brick_03",
+  "res": "2k",
+  "files": {
+   "diff": "red_brick_03_diff_2k.jpg",
+   "nor_gl": "red_brick_03_nor_gl_2k.jpg",
+   "rough": "red_brick_03_rough_2k.jpg",
+   "disp": "red_brick_03_disp_2k.jpg",
+   "arm": "red_brick_03_arm_2k.jpg",
+   "ao": "red_brick_03_ao_2k.jpg"
+  },
+  "bytes": 10943570,
+  "tags": [
+   "red",
+   "industrial",
+   "factory",
+   "brown"
+  ],
+  "name": "Red Brick 03"
+ },
+ "terrazzo_tiles": {
+  "type": "tex",
+  "category": "",
+  "license": "CC0 (Poly Haven)",
+  "source": "https://polyhaven.com/a/terrazzo_tiles",
+  "res": "2k",
+  "files": {
+   "diff": "terrazzo_tiles_diff_2k.jpg",
+   "nor_gl": "terrazzo_tiles_nor_gl_2k.jpg",
+   "rough": "terrazzo_tiles_rough_2k.jpg",
+   "disp": "terrazzo_tiles_disp_2k.jpg",
+   "arm": "terrazzo_tiles_arm_2k.jpg",
+   "ao": "terrazzo_tiles_ao_2k.jpg"
+  },
+  "bytes": 10679074,
+  "tags": [
+   "floor",
+   "home decor",
+   "flooring",
+   "terrazzo",
+   "decorative tiles",
+   "speckled tiles ",
+   "speckled ",
+   "square tiles",
+   "tiled",
+   "interior",
+   "grid"
+  ],
+  "name": "Terrazzo Tiles"
+ },
+ "wood_floor": {
+  "type": "tex",
+  "category": "",
+  "license": "CC0 (Poly Haven)",
+  "source": "https://polyhaven.com/a/wood_floor",
+  "res": "2k",
+  "files": {
+   "diff": "wood_floor_diff_2k.jpg",
+   "nor_gl": "wood_floor_nor_gl_2k.jpg",
+   "rough": "wood_floor_rough_2k.jpg",
+   "disp": "wood_floor_disp_2k.jpg",
+   "arm": "wood_floor_arm_2k.jpg",
+   "ao": "wood_floor_ao_2k.jpg"
+  },
+  "bytes": 14295831,
+  "tags": [
+   "wood",
+   "floor",
+   "wooden",
+   "wooden flooring ",
+   "grain",
+   "wood grain",
+   "interior design",
+   "interior",
+   "flooring"
+  ],
+  "name": "Wood Floor"
+ },
+ "painted_concrete": {
+  "type": "tex",
+  "category": "",
+  "license": "CC0 (Poly Haven)",
+  "source": "https://polyhaven.com/a/painted_concrete",
+  "res": "1k",
+  "files": {
+   "diff": "painted_concrete_diff_1k.jpg",
+   "nor_gl": "painted_concrete_nor_gl_1k.jpg",
+   "rough": "painted_concrete_rough_1k.jpg",
+   "disp": "painted_concrete_disp_1k.jpg",
+   "arm": "painted_concrete_arm_1k.jpg",
+   "ao": "painted_concrete_ao_1k.jpg"
+  },
+  "bytes": 4055540,
+  "tags": [
+   "weathered",
+   "worn",
+   "dirty",
+   "damaged",
+   "chipped",
+   "cracked",
+   "stained",
+   "painted",
+   "ground",
+   "scratched",
+   "flat",
+   "floor",
+   "concrete",
+   "paint",
+   "green"
+  ],
+  "name": "Painted Concrete"
+ },
+ "asphalt_02": {
+  "type": "tex",
+  "category": "",
+  "license": "CC0 (Poly Haven)",
+  "source": "https://polyhaven.com/a/asphalt_02",
+  "res": "2k",
+  "files": {
+   "diff": "asphalt_02_diff_2k.jpg",
+   "nor_gl": "asphalt_02_nor_gl_2k.jpg",
+   "rough": "asphalt_02_rough_2k.jpg",
+   "disp": "asphalt_02_disp_2k.jpg",
+   "arm": "asphalt_02_arm_2k.jpg",
+   "ao": "asphalt_02_ao_2k.jpg"
+  },
+  "bytes": 14720351,
+  "tags": [
+   "asphalt",
+   "cracked",
+   "flat",
+   "road",
+   "asphalt road",
+   "tarmac road",
+   "gritty",
+   "weathered",
+   "grey",
+   "cracking",
+   "tar",
+   "cracks"
+  ],
+  "name": "Asphalt 02"
+ },
+ "concrete_pavers": {
+  "type": "tex",
+  "category": "",
+  "license": "CC0 (Poly Haven)",
+  "source": "https://polyhaven.com/a/concrete_pavers",
+  "res": "1k",
+  "files": {
+   "diff": "concrete_pavers_diff_1k.jpg",
+   "nor_gl": "concrete_pavers_nor_gl_1k.jpg",
+   "rough": "concrete_pavers_rough_1k.jpg",
+   "disp": "concrete_pavers_disp_1k.jpg",
+   "arm": "concrete_pavers_arm_1k.jpg",
+   "ao": "concrete_pavers_ao_1k.jpg"
+  },
+  "bytes": 3850199,
+  "tags": [
+   "interlocking",
+   "pavers",
+   "pavement",
+   "outdoor",
+   "interlocking bricks",
+   "concrete",
+   "stamped concrete",
+   "precast",
+   "pavement patterned",
+   "patterned",
+   "sidewalk texture",
+   "patterned concrete"
+  ],
+  "name": "Concrete Pavers"
+ },
+ "qwantani_sunrise_puresky": {
+  "type": "hdri",
+  "category": "",
+  "license": "CC0 (Poly Haven)",
+  "source": "https://polyhaven.com/a/qwantani_sunrise_puresky",
+  "res": "4k",
+  "files": {
+   "hdr": "qwantani_sunrise_puresky_4k.hdr"
+  },
+  "bytes": 16880600,
+  "tags": [
+   "pure skies"
+  ],
+  "name": "Qwantani Sunrise (Pure Sky)"
+ },
+ "kloofendal_overcast_puresky": {
+  "type": "hdri",
+  "category": "",
+  "license": "CC0 (Poly Haven)",
+  "source": "https://polyhaven.com/a/kloofendal_overcast_puresky",
+  "res": "4k",
+  "files": {
+   "hdr": "kloofendal_overcast_puresky_4k.hdr"
+  },
+  "bytes": 16953534,
+  "tags": [
+   "pure skies"
+  ],
+  "name": "Kloofendal Overcast (Pure Sky)"
+ },
+ "qwantani_mid_morning_puresky": {
+  "type": "hdri",
+  "category": "",
+  "license": "CC0 (Poly Haven)",
+  "source": "https://polyhaven.com/a/qwantani_mid_morning_puresky",
+  "res": "4k",
+  "files": {
+   "hdr": "qwantani_mid_morning_puresky_4k.hdr"
+  },
+  "bytes": 17520241,
+  "tags": [
+   "pure skies"
+  ],
+  "name": "Qwantani Mid Morning (Pure Sky)"
  }
 }

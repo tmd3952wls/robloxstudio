@@ -198,7 +198,14 @@ for i, n in enumerate(["TownA", "TownB", "TownC", "TownD", "TownE2", "TownF", "T
     mx, mz = market[n]["x"], market[n]["z"]
     sgn = 1 if i < 4 else -1
     market[n]["path"] = [(0, mx, mz, market[n]["yaw"]), (3.0, mx, mz - sgn * 4.2, market[n]["yaw"])]
-shot((4, 5), nodyn=True, cam=[(0, (0, 46, 80), (0, 4, -40), 50), (2.85, (0, 18, 40), (0, 6, -40), 46)], ease="smooth", actors=market)
+# (예전 카메라: [(0, (0, 46, 80), (0, 4, -40), 50), (2.85, (0, 18, 40), (0, 6, -40), 46)], ease="smooth")
+# 하늘 높은 곳에서 마을을 내려다보다가 시장 거리 사람들 머리 위로 빨려 내려가는 드론 다이브
+_sky_keys = [((0.0, 150.0, 150.0), (0.0, 0.0, 0.0), 55),
+             ((0.0, 95.0, 110.0), (0.0, 2.0, -5.0), 52),
+             ((0.0, 45.0, 72.0), (0.0, 4.0, -22.0), 48),
+             ((0.0, 22.0, 47.0), (0.0, 6.0, -40.0), 45),
+             ((0.0, 12.0, 34.0), (0.0, 6.5, -40.0), 44)]
+shot((4, 5), nodyn=True, cam=spline_cam(_sky_keys, 2.87, warp=1.5), ease="lin", actors=market)
 # 6  빵 하나에 한 시간.
 tag = (-13.5, 7.0, 34.0)
 shot((6, 6), cam=push((-4.5, 6.2, 37.5), tag, 40, 1.05, amt=0.22), fstop=4.0,

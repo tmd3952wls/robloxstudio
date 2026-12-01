@@ -1771,6 +1771,15 @@ EN_SIGNS = {
 def en_signs():
     """간판·게시판 글자를 영어로. 원래 글자 폭·높이 안에 들어가게 크기를 줄인다(키우지는 않음).
     숨은 컬렉션의 물체는 dimensions 가 갱신되지 않으므로 임시 글자 물체로 잰다."""
+    # 블렌드 안 글꼴 경로가 C:\Users\Windows\Fonts 로 잘못 풀려 네모(□)로 나오므로 시스템 글꼴로 다시 잇는다.
+    for f in bpy.data.fonts:
+        fp = f.filepath
+        if not fp or fp == "<builtin>" or os.path.exists(bpy.path.abspath(fp)):
+            continue
+        alt = os.path.join(r"C:\Windows\Fonts", os.path.basename(fp.replace("\\", "/")))
+        if os.path.exists(alt):
+            f.filepath = alt
+            print("EN_FONT_FIX", f.name, "->", alt, flush=True)
     tcu = bpy.data.curves.new("EN_Measure", "FONT")
     tmp = bpy.data.objects.new("EN_Measure", tcu)
     bpy.context.scene.collection.objects.link(tmp)
