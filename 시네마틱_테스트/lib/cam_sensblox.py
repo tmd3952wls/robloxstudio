@@ -42,7 +42,7 @@ def crash(u):
 
 def snap(u):
     """확 파고들었다가 끝에서 살짝 밀림 (여전히 움직임)"""
-    return 0.85 * ease_out(u, 3.0) + 0.15 * u
+    return 0.7 * ease_out(u, 3.0) + 0.3 * u      # 끝 속도 0.3 (멈춰 보이지 않게)
 
 
 def mix(a, b, u):

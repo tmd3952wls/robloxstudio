@@ -929,12 +929,18 @@ CAMREC = {}      # 프레임 -> (위치, 바라보는 방향, 초점 점) : 가�
 def key_camera(fn):
     """fn(u) -> (위치, 목표, roll, 렌즈[, 조리개, 초점 점]) — 2026-12-03: 매 프레임 초점 거리·조리개도 키 (SensBlox 동적 초점)"""
     cam.data.dof.use_dof = True
+    prev_rot = None
     for fr in range(f0, f1 + 1):
         u = (fr - f0) / max(1, f1 - f0)
         p, tgt, roll, ln, fs, fp = SB.unpack(fn(u))
         p = inside(p, tgt)
         cam.location = p
         look.aim(cam, tgt, roll)
+        if prev_rot is not None:          # 회전값이 프레임 사이에서 360도 튀지 않게 (튀면 모션블러로 화면이 번짐 — 거의 수직 조감도에서 생김)
+            e_ = cam.rotation_euler.copy()
+            e_.make_compatible(prev_rot)
+            cam.rotation_euler = e_
+        prev_rot = cam.rotation_euler.copy()
         cam.data.lens = ln
         cam.data.dof.focus_distance = max(0.2, (fp - p).length)
         cam.data.dof.aperture_fstop = fs
@@ -1559,7 +1565,7 @@ elif shot in ("c27", "c28", "c29", "c30", "c31", "c32", "c33", "c34"):
         flashlight(h, lambda t: 0.6)
         mid = Vector(((MG[0] + HG1[0]) / 2, (MG[1] + HG1[1]) / 2, 1.0))
         # A: 옷장 쪽에서 본 나란히 선 둘 (낮은 앵글)  B: 둘이 함께 포효 — 아래에서 밀고 들어감
-        fn = shaky(seq([(T0, orb(mid + Vector((0, 0, 0.35)), 30, 8, -4, 2, 2.3, 1.7, 20, 24))]), pulse(L(43) + 0.3, 0.05, 2.0))
+        fn = shaky(seq([(T0, orb(mid + Vector((0, 0, 0.35)), -22, -4, -4, 2, 2.3, 1.7, 20, 24))]), pulse(L(43) + 0.3, 0.05, 2.0))
     elif shot == "c31":
         monster([(-1, "roar", MG[0], MG[1], yC, None)], scl=MS_UP)
         h, tl = add("Haru", "하루", HG1, facing(HG1, CLOSET), emo=(("결심", 1.0),), extra=[lambda c, t: arm(c, 1, -90, -4)])
@@ -1683,6 +1689,114 @@ elif shot == "c31":
         (T0, SB.sb_sym_reveal(Vector((CLOSET.x, CLOSET.y, 0)), (1, 0, 0), 5.3, 4.3, 0.55, 0.75, 1.3, lens=(16, 18), fstop=6.3)),
         (T_BLAST - 0.2, SB.sb_dolly_zoom(midb, (1, 0.12, 0), 1.7, 2.55, lens0=18, fstop=4.0)),
     ], T0, DUR), pulse(T_BLAST, 0.05, 2.0))
+
+# ------------------------------------------------------------------ 2026-12-03 SensBlox 카메라 (나머지 컷)
+HB = Vector((H_BED[0], H_BED[1], 1.85))                     # 침대 위 하루 머리 (대략)
+UB = Vector((BR.BED_X, UNDER_HEAD_Y, 0.32))                 # 침대 밑 괴물 얼굴 자리
+def _hand(side=1):
+    return smooth_tg(lambda t: (BUM._tick(t), BUM.chain_world(BUM.wr[side]).translation.copy())[1], w=0.25)
+def _mhead():
+    return smooth_tg(lambda t: mon_head(t), w=0.2)
+if shot == "c02":
+    # 넓게: 침대 축선 낮은 곳에서 뒤 위로 쭉 빠지며 침대 전체(위 하루, 밑 괴물) 리빌 (16mm)
+    fn = SB.sequence([(T0, SB.sb_sym_reveal(Vector((BR.BED_X, 3.3, 0)), (0, 1, 0), 2.7, 3.7, 0.45, 1.5, 0.85, lens=(16, 18), fstop=6.3))], T0, DUR)
+elif shot == "c03":
+    # 하루 소개: 침대 위 하루를 옆에서 앞으로 돌아 들어감 (30mm)
+    fn = SB.sequence([(T0, SB.sb_arc_orbit(Vector((H_BED[0], H_BED[1], 1.35)), 2.5, 2.1, -70, -30, 1.75, 1.6, head_dz=0.2, lens=(28, 30), fstop=3.2, face_az=-90))], T0, DUR)
+elif shot == "c04":
+    hnd = _hand(1)
+    # A 천장에서 내려다본 잠든 침대 (침대 밑은 안 보임)  B 바닥 18cm 로 침대 밑을 스치며 긁는 발톱으로
+    fn = SB.sequence([
+        (T0, SB.sb_top_down(Vector((BR.BED_X, 3.2, 1.2)), 2.9, 2.6, yaw_drift=9.0, pitch_deg=87.0, lens=(24, 26), fstop=6.3, yaw0=90.0)),
+        (Wt(4, "something"), SB.sb_low_skim([Vector((BR.BED_X + 0.75, 0.55, 0)), Vector((BR.BED_X + 0.45, 1.0, 0)), Vector((BR.BED_X + 0.3, 1.25, 0))],
+                                            [hnd, hnd], z_offset=0.18, lens=(16, 18), fstop=5.6)),
+    ], T0, DUR)
+elif shot == "c05":
+    hnd = _hand(1)
+    # 침대 다리를 화면 가장자리에 걸치고 옆으로 미끄러지며 "Scratch. Scratch. Scratch." 긁는 손 (32mm, f2.6)
+    fn = SB.sequence([(T0, SB.sb_fg_parallax(hnd, (0, 1, 0), 0.7, 1.75, 0.28, view_dir=(-1.0, -0.35, 0), lens=30, fstop=2.8))], T0, DUR)
+elif shot == "c07":
+    # A 침대 위 하루를 등 뒤에서 옆으로 (28mm)  B "Flashlight in my hand" 하루 얼굴로 파고듦 (35->46mm)
+    fn = SB.sequence([
+        (T0, SB.sb_arc_orbit(Vector((H_BED[0], H_BED[1], 1.35)), 2.1, 2.2, 80, 30, 1.9, 1.7, head_dz=0.25, lens=(26, 28), fstop=4.0, face_az=-90)),
+        (L(8), SB.sb_snap_ecu(HB, (0.25, -1.0, 0), d0=1.9, d1=1.15, roll=(0, -6), lens=(32, 44), fstop=2.6, dz=-0.05)),
+    ], T0, DUR)
+elif shot == "c09":
+    hnd = _hand(1)
+    # "Scratch." 침대 밑 발톱으로 확 꽂힘
+    fn = SB.sequence([(T0, SB.sb_snap_ecu(lambda t: hnd(t) + Vector((0, 0, 0.08)), (0.35, -1.0, 0), d0=1.5, d1=0.75, roll=(0, 7), lens=(26, 38), fstop=2.6))], T0, DUR)
+elif shot == "c10":
+    # 하루 어깨 너머로 손전등이 비추는 침대 밑으로 밀고 들어감
+    # 손전등을 침대 밑으로 겨누는 하루를 옆에서, 침대 쪽으로 미끄러지며 (전경 걸치기)
+    fn = SB.sequence([(T0, SB.sb_fg_parallax(Vector(((-1.55 + BR.BED_X) / 2, (0.55 + UNDER_HEAD_Y) / 2, 0.45)), (-0.3, 1, 0), 0.6, 2.3, 0.55, view_dir=(1.0, -0.35, 0), lens=24, fstop=4.0))], T0, DUR)
+elif shot == "c11":
+    hd11 = _mhead()
+    # A 바닥 높이로 침대 밑을 향해 천천히  B "stared" 에 하얀 얼굴로 확 (더치)
+    fn = SB.sequence([
+        (T0, SB.sb_low_skim([Vector((BR.BED_X - 0.35, 0.05, 0)), Vector((BR.BED_X - 0.2, 0.45, 0))], [hd11, hd11], z_offset=0.24, lens=(18, 20), fstop=5.6)),
+        (T_ST - 0.1, SB.sb_snap_ecu(hd11, (0.2, -1.0, 0), d0=1.5, d1=0.95, roll=(0, -9), lens=(30, 44), fstop=2.4, dz=0.02)),
+    ], T0, DUR)
+elif shot == "c12":
+    hd12 = _mhead()
+    hR = _hand(1)
+    # A "No eyes." 눈구멍 초근접  B "Long claws." 바닥에서 뻗어 오는 발톱을 옆으로 스치며 (32mm 전경 걸치기)  C "A grin..." 버티고로 얼굴
+    fn = SB.sequence([
+        (T0, SB.sb_snap_ecu(hd12, (0.1, -1.0, 0), d0=1.3, d1=1.0, lens=(36, 44), fstop=2.4, dz=0.03)),
+        (Wt(14, "Long"), SB.sb_fg_parallax(hR, (1, 0, 0), 0.8, 1.2, 0.3, view_dir=(0.35, -1.0, 0), lens=30, fstop=2.8)),
+        (Wt(14, "A"), SB.sb_dolly_zoom(hd12, (0.15, -1.0, 0), 1.0, 2.0, lens0=40, fstop=3.2)),
+    ], T0, DUR)
+elif shot == "c13":
+    t_f13 = L(15) + 0.05
+    hh = lambda t: lerp(Vector((-1.55, 0.55, 0.8)), Vector((-1.05, -0.2, 0.62)), smooth(ramp(t, t_f13, t_f13 + 0.45)))
+    # "I screamed." 하루 얼굴로 확 + 반대로 기울어지는 더치
+    fn = shaky(SB.sequence([(T0, SB.sb_snap_ecu(hh, lambda t: Vector((BR.BED_X, 1.2, 0)) - hh(t), d0=1.9, d1=1.2, roll=(0, -10), lens=(28, 40), fstop=2.6, side=0.25))], T0, DUR),
+               pulse(t_f13, 0.05, 2.5))
+elif shot == "c22":
+    # A 침대 밑 바닥을 스치며 7년의 자리를 따라감 (16mm)  B "He had never missed one." 천장에서 내려다본 나란히 앉은 둘
+    fn = SB.sequence([
+        (T0, SB.sb_low_skim([Vector((-0.75, 1.6, 0)), Vector((-1.1, 2.6, 0)), Vector((-1.4, 3.6, 0))],
+                            [Vector((-2.4, 2.5, 0.1)), Vector((-2.5, 3.4, 0.1)), Vector((-2.6, 4.3, 0.1))], z_offset=0.4, lens=(16, 18), fstop=5.6)),
+        (L(32), SB.sb_top_down(Vector((-1.25, 0.2, 0.6)), 3.2, 3.45, yaw_drift=-8.0, pitch_deg=87.0, lens=(26, 26), fstop=6.3, yaw0=30.0)),
+    ], T0, DUR)
+elif shot == "c24":
+    # "the closet door creaked" 옷장 문 버티고 (다가가며 화각은 넓어짐)
+    fn = SB.sequence([(T0, SB.sb_dolly_zoom(CLOSET + Vector((0, 0, -0.1)), (-1, -0.15, 0), 3.4, 2.2, lens0=26, fstop=5.6))], T0, DUR)
+elif shot == "c32":
+    J = CLOSET + Vector((0.3, 0, 0.1))
+    old32 = fn
+    # A "shrieked" 옷장 안 그림자로 확  B 그림자가 줄어드는 옷장 안으로 (기존)  C "just my old jacket" 재킷 버티고
+    fn = SB.sequence([
+        (T0, SB.sb_snap_ecu(J, (-1, -0.2, 0), d0=2.6, d1=1.7, roll=(0, 6), lens=(24, 34), fstop=3.2)),
+        (L(47), lambda u, t: old32(u)),
+        (L(49), SB.sb_dolly_zoom(J, (-1, -0.1, 0), 1.5, 2.3, lens0=30, fstop=4.0)),
+    ], T0, DUR)
+elif shot == "c35":
+    old35 = fn
+    # A "That night..." 천장에서 내려다본 잠든 괴물과 지키는 하루 (넓게)  B·C 는 기존 (잠든 얼굴 / 날이 밝도록)
+    fn = SB.sequence([
+        (T0, SB.sb_top_down(Vector((-1.1, 2.2, 0.5)), 3.3, 3.6, yaw_drift=10.0, pitch_deg=86.0, lens=(24, 24), fstop=6.3, yaw0=0.0)),
+        (L(55), lambda u, t: old35(u)),
+    ], T0, DUR)
+elif shot == "c36":
+    # 아침: 침대 가장자리 하루를 옆에서 앞으로 돌아 들어감 (28mm)
+    fn = SB.sequence([(T0, SB.sb_arc_orbit(Vector((BR.BED_X + 0.62, 3.0, 1.2)), 2.7, 2.2, 75, 25, 1.6, 1.45, head_dz=0.3, lens=(26, 30), fstop=3.6,
+                                           face_az=math.degrees(math.atan2(-0.3, 1.0))))], T0, DUR)
+elif shot == "c37":
+    old37 = fn
+    hd37 = _mhead()
+    # A 넓게 (기존)  B "I heard scratching" 하루 얼굴로  C "sound asleep under my bed" 바닥을 스쳐 잠든 괴물 얼굴로
+    fn = SB.sequence([
+        (T0, SB.sb_arc_orbit(Vector((H_BED[0], H_BED[1], 1.35)), 3.0, 2.6, -40, -12, 2.0, 1.85, head_dz=0.2, lens=(20, 22), fstop=5.6, face_az=-90)),
+        (L(60), SB.sb_snap_ecu(HB, (0.3, -1.0, 0), d0=1.8, d1=1.2, roll=(0, 5), lens=(30, 42), fstop=2.6, dz=-0.05)),
+        (L(61), SB.sb_low_skim([Vector((BR.BED_X + 0.6, 0.6, 0)), Vector((BR.BED_X + 0.35, 1.0, 0))], [hd37, hd37], z_offset=0.22, lens=(18, 22), fstop=4.0)),
+    ], T0, DUR)
+elif shot == "c38":
+    old38 = fn
+    # A 하루 뒤에서 옷장으로 (기존)  B "Should I open it?" 옷장 문 버티고로 끝
+    fn = SB.sequence([
+        (T0, lambda u, t: old38(u)),
+        (L(63), SB.sb_dolly_zoom(CLOSET + Vector((0, 0, -0.1)), (-1, -0.2, 0), 2.0, 3.0, lens0=22, fstop=4.0)),
+    ], T0, DUR)
 
 if fn is None:
     raise SystemExit(f"no camera for {shot}")
