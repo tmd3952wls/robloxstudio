@@ -1118,10 +1118,13 @@ for _k in ("shL", "shR", "elL", "elR", "eltL", "eltR", "wrL", "wrR", "curlL", "c
 PZ["prone_reach"] = dict(PZ["prone"], **_arms("R", CR_PULL_PATH[0], 0.6))
 PZ["prone_both"] = dict(PZ["prone"], **_arms("R", CR_PULL_PATH[0], 0.6), **_arms("L", CR_PULL_PATH[0], 0.6))
 PZ["sleep"] = dict(PZ["prone"], neck=-18, head=-6, jaw=0, curl=0.35)
+PZ["sleep_floor"] = dict(PZ["sleep"], sh=(150, 80), el=70, elt=-100, wr=0, curl=0.3)   # 손을 머리 양옆 바닥에 (손목 높이 0.11m, 격자 탐색)     # 12-03 사용자 "누운 괴물 손이 잘려 안 보임": c35·c36 전용 (침대 밑 c37·c38 은 그대로)
+if os.environ.get("SLEEP_ARM"):
+    PZ["sleep_floor"].update({k: (tuple(v) if isinstance(v, list) else v) for k, v in json.loads(os.environ["SLEEP_ARM"]).items()})
 
 # 2026-12-02 사용자: "팔다리가 굳어 있다", "앉은 다리가 아니라 발이 반대로 꺾였다" -> 모든 서기·앉기 자세는 발을 바닥에 둔 다리 IK (무릎이 앞으로)
 #  hz: 엉덩이 피벗 높이(크기 1 기준, 똑바로 서면 ~1.55), fLx/fLy·fRx/fRy: 몸 기준 발 자리(-y 가 앞), ik: 다리 IK 비중
-for _k in ("prone", "prone_reach", "prone_both", "sleep"):
+for _k in ("prone", "prone_reach", "prone_both", "sleep", "sleep_floor"):
     PZ[_k].update(ik=0.0, hz=0.4, fLx=-0.25, fLy=1.45, fRx=0.25, fRy=1.45)
 _FT = dict(ik=1.0, fLx=-0.24, fLy=-0.02, fRx=0.24, fRy=-0.02, lL=0.0, lR=0.0, life=1.0)
 PZ["stand"] = dict(MO.POSES["stand"], hz=1.52, **_FT)
@@ -1500,7 +1503,7 @@ elif shot in ("c21", "c22", "c23", "c24", "c25", "c26"):
         hand = smooth_tg(lambda t: (BUM._tick(t), BUM.chain_world(BUM.wr[-1]).translation.copy())[1], w=0.3)
         # A: "I'm getting tired, Haru" 지친 괴물 얼굴  B: 갈라진 피부·부러진 발톱을 훑는 가까운 이동
         fn = seq([(T0, orb(hd, FA + 18, FA + 6, 4, 2, 1.95, 1.55, 28)),
-                  (L(34), orb(hand, FA - 45, FA + 20, 26, 20, 1.15, 1.0, 30))])
+                  (L(34), orb(hand, FA - 95, FA - 40, 28, 20, 1.15, 1.0, 30))])   # 12-03 하루 몸 관통 수정: 하루 반대쪽으로 돎
     else:
         # c24 문 삐걱 / c25 포스터 / c26 손가락 — 둘 다 옷장 쪽으로 고개
         monster([(-1, "slump", MS_[0], MS_[1], facing(MS_, HS_), ZS), (T_CREAK + 0.4, "sit", MS_[0], MS_[1], facing(MS_, CLOSET), ZS)],
@@ -1608,7 +1611,7 @@ elif shot in ("c27", "c28", "c29", "c30", "c31", "c32", "c33", "c34"):
 elif shot in ("c35", "c36"):
     # 침대 옆 바닥에서 엎드려 자는 괴물, 침대 가장자리에 앉아 지키는 하루 -> 새벽 -> 아침
     MP = (-0.75, 2.3)                   # 엉덩이 (몸은 -y 로 뻗고 머리는 남쪽)
-    monster([(-1, "sleep", MP[0], MP[1], 0.0, ZPRONE)], scl=MS_UP)
+    monster([(-1, "sleep_floor", MP[0], MP[1], 0.0, ZPRONE)], scl=MS_UP, life=0.15)     # 잠: 숨쉬기 정도만
     hp = (BR.BED_X + 0.62, 3.0)
     def edge(c, t):
         c.root.location.z = BR.MAT_TOP + 0.1 - 2 * HS - 0.05
@@ -1779,8 +1782,8 @@ elif shot == "c35":
     ], T0, DUR)
 elif shot == "c36":
     # 아침: 침대 가장자리 하루를 옆에서 앞으로 돌아 들어감 (28mm)
-    fn = SB.sequence([(T0, SB.sb_arc_orbit(Vector((BR.BED_X + 0.62, 3.0, 1.2)), 2.7, 2.2, 75, 25, 1.6, 1.45, head_dz=0.3, lens=(26, 30), fstop=3.6,
-                                           face_az=math.degrees(math.atan2(-0.3, 1.0))))], T0, DUR)
+    # 12-03 사용자 "뚝뚝 끊긴다": 예전 궤도는 벽 밖에서 출발해 inside() 보정으로 4번 튐 -> 방 안에서 하루 정면으로 부드럽게 다가가며 줌인
+    fn = seq([(T0, orb(Vector((BR.BED_X + 0.62, 3.0, 1.45)), -2, -24, 10, 6, 3.1, 2.0, 22, 30))])
 elif shot == "c37":
     old37 = fn
     hd37 = _mhead()
@@ -1979,6 +1982,12 @@ def motion():
 if mode == "motion":
     if BUM is not None:
         motion()
+    sys.exit(0)
+if mode == "handz":
+    sc.frame_set(int(os.environ.get("STILL_F", f0)))
+    BUM._tick((sc.frame_current - 1) / 30.0)
+    for s_ in (-1, 1):
+        print("HAND", s_, [round(v, 2) for v in BUM.chain_world(BUM.wr[s_]).translation], "SH", [round(v, 2) for v in BUM.chain_world(BUM.sh[s_]).translation])
     sys.exit(0)
 if mode == "measure":
     measure()
